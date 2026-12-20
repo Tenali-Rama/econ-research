@@ -1,10 +1,14 @@
-# Carbon Borders Without Carbon Bills: The Anticipation Effects of the EU's CBAM on India's Carbon-Intensive Exports
+# Covered, Not Yet Cut: India's CBAM-Covered Exports to the EU Through the Announcement and Reporting Phases
+
+<!-- Original title, kept for reference and easy switch-back:
+"Carbon Borders Without Carbon Bills: The Anticipation Effects of the EU's CBAM on India's Carbon-Intensive Exports"
+See docs/title_options.md for alternatives. -->
 
 ## 1. Title Page
 
 **Author:** Satvik Gupta
 **Affiliation:** IIM Sambalpur
-**Email:** tenalirama.krishna125@gmail.com
+**Email:** bsdsai25satvikg@iimsambalpur.ac.in
 **Date:** November 2026
 
 **Keywords:** Carbon Border Adjustment Mechanism; export competitiveness; carbon leakage; gravity model; difference-in-differences; anticipation effects; India; EU trade policy
@@ -15,14 +19,14 @@
 
 ## 2. Abstract
 
-The EU's Carbon Border Adjustment Mechanism (CBAM) charges for embedded carbon only from January 2026, but exporters have faced its expectations since the July 2021 proposal. We provide, to our knowledge, among the first product-level, destination-counterfactual estimates of CBAM's effects on India's exports across all covered sectors, using 2013–2024 BACI data and a Poisson pseudo-maximum-likelihood (PPML) triple-difference design (covered × EU × post; product-year and destination-year fixed effects). Our headline finding is a *null*: we find no evidence that India's covered exports to the EU fell after the announcement or during the transitional reporting phase. The PPML point estimate for the announcement window is positive (+0.515 log points), but we show it is *not* robust: re-drawing the random uncovered control sample (five alternative seeds) shrinks the estimate to between −0.101 and +0.142, all statistically zero, and wild-cluster bootstrap (p=0.223) and randomization inference (p=0.25) do not reject the null. Within covered goods, the negative gradient with default embedded carbon intensity (−0.214) is suggestive of reallocation toward cleaner products, but it does not survive sector fixed effects and its event-study pre-period is not flat, so we treat it as suggestive rather than established. The defensible reading is that, so far, CBAM's anticipation phase has not measurably reduced India's covered exports to the EU; whether composition shifts toward cleaner goods, and what happens once certificates are priced from January 2026, remain open questions — making measurement-and-verification capacity, default-value negotiation, and recognition of Indian carbon pricing prudent policy levers regardless of how the anticipation-phase estimates resolve.
+The EU's Carbon Border Adjustment Mechanism (CBAM) charges for embedded carbon only from January 2026, but exporters have faced its expectations since the July 2021 proposal. We provide, to our knowledge, among the first product-level, destination-counterfactual estimates of CBAM's effects on India's exports across all covered sectors, using 2013–2024 BACI data and a Poisson pseudo-maximum-likelihood (PPML) triple-difference design (covered × EU × post; product-year and destination-year fixed effects). Our headline finding is a *null*: we find no evidence that India's covered exports to the EU fell after the announcement or during the transitional reporting phase. The PPML point estimate for the announcement window is positive (+0.515 log points), but we show it is *not* robust: re-drawing the random uncovered control sample (five alternative seeds) shrinks the estimate to between −0.101 and +0.142, all statistically zero, so any inference about the sign of the effect rests on which controls are drawn. A wild-cluster bootstrap on the OLS-log counterpart of the baseline, by contrast, is consistent with the clustered standard errors (p=0.012, with both Webb and Rademacher weights), and a 40-draw randomization test is inconclusive (p=0.25, with 1/40 the smallest attainable p-value). Within covered goods, the negative gradient with default embedded carbon intensity (−0.214) is suggestive of reallocation toward cleaner products, but it does not survive sector fixed effects and its event-study pre-period is not flat, so we treat it as suggestive rather than established. The defensible reading is that, so far, CBAM's anticipation phase has not measurably reduced India's covered exports to the EU; whether composition shifts toward cleaner goods, and what happens once certificates are priced from January 2026, remain open questions — making measurement-and-verification capacity, default-value negotiation, and recognition of Indian carbon pricing prudent policy levers regardless of how the anticipation-phase estimates resolve.
 
 ---
 
 ## Research Highlights
 
 - No evidence that India's covered exports to the EU declined after CBAM's announcement or in the reporting phase.
-- The positive announcement-window point estimate (+0.515) is not robust to control-sample re-draws or to wild-bootstrap/randomization inference.
+- The positive announcement-window point estimate (+0.515) is not robust to control-sample re-draws; design-based checks either agree with the clustered standard errors (wild-cluster bootstrap on the OLS counterpart, p=0.012) or are inconclusive (randomization inference, 40 draws).
 - The negative carbon-intensity gradient (−0.214) is suggestive of reallocation toward cleaner goods but does not survive sector fixed effects.
 - Early CBAM has not yet acted as a volume tax on Indian exports; the untested margin is the certificate payment from January 2026.
 - Policy should target measurement capacity, default values and carbon-price recognition as insurance, not as a response to an established trade shock.
@@ -72,7 +76,7 @@ Ex-post work is young. A Nature Climate Change analysis (Vriz, Cojoianu, Fischer
 
 ### 6.4 Ex-post evidence — India
 
-For India, four studies matter. Kumar and Sen (2025, Climate Policy) estimate long-run PMG-ARDL relations between importing-country regulation and India's pollution-intensive exports over 1994–2020 — ending before CBAM. Kumari and Ganguly (2025, Indian Economic Review) apply PPML gravity with destination-level CBAM exposure scores to India's exports — the closest methodological relative; its treatment varies by destination, not by product coverage. Karuppiah (2026, Research Square preprint) runs a monthly DiD on India's engineering-goods exports, EU destination only, and finds covered products fell ~11.5% during the reporting phase and ~18.2% once payment began — powerful suggestive evidence, but without a destination counterfactual, restricted to engineering goods, and not peer-reviewed at the time of writing. Vriz et al. (2026) cover the firm margin in steel, as above. Policy-market analyses by Indian think tanks document exposure magnitudes and compliance readiness but do not identify causal trade effects.
+For India, four studies matter. Rai and Sen (2025, Climate Policy) estimate long-run PMG-ARDL relations between importing-country regulation and India's pollution-intensive exports over 1994–2020 — ending before CBAM. Kumari and Ganguly (2025, Indian Economic Review) apply PPML gravity with destination-level CBAM exposure scores to India's exports — the closest methodological relative; its treatment varies by destination, not by product coverage. Karuppiah (2026, Research Square preprint) runs a monthly DiD on India's engineering-goods exports, EU destination only, and finds covered products fell ~11.5% during the reporting phase and ~18.2% once payment began — powerful suggestive evidence, but without a destination counterfactual, restricted to engineering goods, and not peer-reviewed at the time of writing. Vriz et al. (2026) cover the firm margin in steel, as above. Policy-market analyses by Indian think tanks document exposure magnitudes and compliance readiness but do not identify causal trade effects.
 
 ### 6.5 Gravity and trade-policy evaluation methods
 
@@ -121,11 +125,11 @@ Placebo: fake treatment in 2018, estimated on the pre-2022 sample so the fake wi
 
 ### 9.1 Descriptive evidence
 
-Between 2019 and 2024, India's exports of CBAM-covered products to the EU peaked at USD 4.2 billion in 2022 and fell to USD 3.0 billion by 2024 (Table D1, Figure 1); covered products were 5.6% of India's exports to the EU in 2022 and 3.9% in 2024 (Figure 2). Read alone, this looks like a CBAM shock. But covered exports to *non-EU* destinations fell over the same period (USD 13.0bn in 2022 to USD 10.5bn in 2024), and the fixed-effects design below nets out EU-wide import demand and India-wide product trends. The regressions tell a different story than the raw trend.
+Between 2019 and 2024, India's exports of CBAM-covered products to the EU peaked at USD 4.2 billion in 2022 and fell to USD 3.0 billion by 2024 (Figure 1 and the accompanying descriptive table); covered products were 5.6% of India's exports to the EU in 2022 and 3.9% in 2024 (Figure 2). Read alone, this looks like a CBAM shock. But covered exports to *non-EU* destinations fell over the same period (USD 13.0bn in 2022 to USD 10.5bn in 2024), and the fixed-effects design below nets out EU-wide import demand and India-wide product trends. The regressions tell a different story than the raw trend.
 
 ### 9.2 Baseline results
 
-**Table 1 (T1, T2). Triple-difference PPML, product-year and destination-year fixed effects, clustered by product.**
+**Table 1. Triple-difference PPML, product-year and destination-year fixed effects, clustered by product.**
 
 | | (1) value | (2) value | (3) quantity | (4) continuous |
 |---|---|---|---|---|
@@ -135,11 +139,11 @@ Between 2019 and 2024, India's exports of CBAM-covered products to the EU peaked
 | covered × EU (control) | −0.068 | −0.068 | −0.799 | — |
 | covered × EU × carbon intensity (control) | | | | +0.439 |
 
-The announcement-window coefficient is positive (+0.515; exp(0.515)−1 ≈ +67% if taken at face value) and significant at conventional clustered-SE levels, and the quantity margin is larger still. The reporting phase (2024) shows no incremental change (+0.096, p=0.38). However — and this is central to how the findings should be read — the estimate is **not robust** to the construction of the control sample or to small-sample inference (§9.3). We therefore treat the positive point estimate as an indication that no decline occurred, not as evidence of a causal increase. Existing robustness that *does* hold: +0.515 (p<0.001) clustering by destination, +0.433 (p=0.012) after dropping the five highest-value products, +0.590 (p=0.004) with a direct war/energy-shock control (§9.3), and a placebo with a fake 2018 treatment date, estimated on the pre-2022 sample so that the fake window does not overlap the true post period, yields +0.040 (p=0.82).
+The announcement-window coefficient is positive (+0.515; exp(0.515)−1 ≈ +67% if taken at face value) and significant at conventional clustered-SE levels, and the quantity margin is larger still. The reporting phase (2024) shows no incremental change (+0.096, p=0.38). However — and this is central to how the findings should be read — the estimate is **not robust** to the construction of the control sample (§9.3). We therefore treat the positive point estimate as an indication that no decline occurred, not as evidence of a causal increase. Existing robustness that *does* hold: +0.515 (p<0.001) clustering by destination, +0.433 (p=0.012) after dropping the five highest-value products, +0.590 (p=0.004) with a direct war/energy-shock control (§9.3), and a placebo with a fake 2018 treatment date, estimated on the pre-2022 sample so that the fake window does not overlap the true post period, yields +0.040 (p=0.82).
 
 **Event study (Figure 3, Table T5).** The eight pre-announcement coefficients (2013–2020) are individually small and statistically zero, but not perfectly flat — 2020 is −0.224 (SE 0.309) — and the post-period is imprecisely estimated: +0.447 (p=0.050) in 2022, +0.384 (p=0.20) in 2023, +0.513 (p=0.073) in 2024. We read the event study as consistent with no pre-existing differential trend at conventional significance levels, while acknowledging limited power: neither a clean pass nor a clean failure of the pre-trend test, and no precisely dated post-announcement effect beyond 2022.
 
-**EU-only check (T9).** A 2×2 DiD restricted to EU destinations (covered × post with product, destination and year fixed effects) yields +0.133 (p=0.26): covered products did not simply boom worldwide. The precise estimate requires the destination contrast — which is what the triple difference provides — and the weaker EU-only point estimate suggests part of any aggregate growth reflects EU-specific demand for covered goods in this window; given the fragility documented in §9.3, this contrast should not be over-interpreted.
+**EU-only check.** A 2×2 DiD restricted to EU destinations (covered × post with product, destination and year fixed effects) yields +0.133 (p=0.26): covered products did not simply boom worldwide. The precise estimate requires the destination contrast — which is what the triple difference provides — and the weaker EU-only point estimate suggests part of any aggregate growth reflects EU-specific demand for covered goods in this window; given the fragility documented in §9.3, this contrast should not be over-interpreted.
 
 ### 9.3 Sensitivity of the baseline estimate
 
@@ -147,13 +151,13 @@ Because the estimation sample retains a fixed-seed (42) random subset of uncover
 
 - **Seed re-draws.** The announcement-window coefficient ranges from −0.101 to +0.142 across the five alternative seeds; none is statistically distinguishable from zero (p = 0.47–0.99). The baseline +0.515 is sensitive to which random controls are drawn.
 - **Larger control samples.** With 10× controls the estimates are +0.031, +0.166 and +0.163 (all p ≥ 0.31).
-- **Wild-cluster bootstrap.** Null-imposed bootstrap by product cluster (Webb weights, B=999) gives p=0.223 for the OLS counterpart of the baseline (t=2.54).
-- **Randomization inference.** Pseudo-coverage across products (40 draws) gives p=0.25 (approximate; few draws).
-- **Extensive margin.** A linear probability model of any-positive-export status shows no differential exit of covered products from the EU market (−0.0077, p=0.24).
+- **Wild-cluster bootstrap.** Imposing the null and bootstrapping the restricted residuals by product cluster (B=999; Webb six-point weights, and Rademacher weights as a cross-check) gives p=0.012 for the OLS-log counterpart of the baseline (t=2.54), in line with the asymptotic clustered p-value — as expected with ~5,100 clusters. This check is on the OLS-log counterpart, not the PPML specification.
+- **Randomization inference.** Assigning pseudo-coverage across products (40 draws) gives p=0.25: ten of the 40 placebo coefficients are at least as large in absolute value as the observed one. With only 40 draws the smallest attainable p-value is 1/40 = 0.025, so this test is a coarse approximation and, as implemented, cannot reject the null at conventional significance levels.
+- **Extensive margin.** A linear probability model of any-positive-export status shows no differential exit of covered products from the EU market (−0.0077, p=0.24) *within the active margin* — products India exports somewhere in that year. Global exit of covered products (disappearance from all destinations) is outside the design (limitation xi).
 - **War/energy-shock control.** Adding a covered-EU-specific war-exposure control leaves the announcement coefficient at +0.590 (p=0.004); the war control does not drive the positive estimate — though, given the seed sensitivity, neither result should be read as a robust positive effect.
 - **Timing splits.** Post = 2023+ gives +0.434 (p=0.032); post = 2024 only gives +0.456 (p=0.016); splitting the window, the 2023 increment is ≈ 0 (−0.001, p=1.00) conditional on 2022 (+0.516, p=0.003). Year-by-year, only 2022 reaches conventional significance.
 
-**Table 2 (I_seed_*, I12_ctrl10x_*, I04, I05, R16, R08, R13–R15). Sensitivity of the announcement-window estimate (covered × EU × post-ann.).**
+**Table 2. Sensitivity of the announcement-window estimate (covered × EU × post-announcement).**
 
 | Specification | Estimate | Std. Error | p |
 |---|---|---|---|
@@ -169,8 +173,8 @@ Because the estimation sample retains a fixed-seed (42) random subset of uncover
 | Ctrl-10×, seed 2 | +0.166 | 0.165 | 0.31 |
 | Ctrl-10×, seed 3 | +0.163 | 0.162 | 0.32 |
 | *Design-based inference and margins* | | | |
-| Wild-cluster bootstrap (OLS counterpart) | t_obs = 2.54 | — | 0.223 |
-| Randomization inference (40 draws) | — | — | 0.25 |
+| Wild-cluster bootstrap (OLS-log counterpart, Webb and Rademacher) | t_obs = 2.54 | — | 0.012 |
+| Randomization inference (40 draws; smallest attainable 0.025) | — | — | 0.25 |
 | Extensive margin (LPM, any exports) | −0.008 | 0.007 | 0.24 |
 | *War/energy-shock control* | | | |
 | Triple-diff with war×EU control | +0.590 | 0.207 | 0.004 |
@@ -180,21 +184,21 @@ Because the estimation sample retains a fixed-seed (42) random subset of uncover
 | 2022 vs. 2023 split: 2022 | +0.516 | 0.175 | 0.003 |
 | 2022 vs. 2023 split: 2023 increment | −0.001 | 0.177 | 1.00 |
 
-Overall reading: across every specification there is **no evidence of a decline** in covered exports to the EU — coefficients are zero or positive — but the positive point estimates are fragile to the control sample and to design-based inference. We report them as suggestive of no negative effect, not as evidence of a positive one.
+Overall reading: across every specification there is **no evidence of a decline** in covered exports to the EU — coefficients are zero or positive — but the positive point estimates are fragile to the composition of the control sample. Design-based inference on the OLS-log counterpart agrees with the clustered standard errors; the 40-draw randomization test is too coarse to discriminate. We report them as suggestive of no negative effect, not as evidence of a positive one.
 
 ### 9.4 The carbon-intensity gradient: suggestive evidence
 
-**Continuous treatment (T4).** In the baseline continuous specification, each additional tonne of default CO2 per tonne of product is associated with ~19% lower covered exports to the EU after the announcement (−0.214, SE 0.070), conditional on a positive covered×EU×carbon control (+0.439). Three reasons to treat this as *suggestive rather than established*:
+**Continuous treatment (column 4 of Table 1).** In the baseline continuous specification, each additional tonne of default CO2 per tonne of product is associated with ~19% lower covered exports to the EU after the announcement (−0.214, SE 0.070), conditional on a positive covered×EU×carbon control (+0.439). Three reasons to treat this as *suggestive rather than established*:
 
-- **What the +0.439 control captures.** It nets out the pre-existing relationship between carbon intensity and the covered-EU export differential. The gradient event study (E11) shows this pre-period differential is large, significant and *not flat*: covered×EU×carbon×year coefficients run from +0.29 (2015) to +0.52 (2019) across 2013–2021, all p<0.001. The triple difference therefore differences out a strong differential pre-trend rather than a stable level, which weakens identification.
+- **What the +0.439 control captures.** It nets out the pre-existing relationship between carbon intensity and the covered-EU export differential. The gradient event study shows this pre-period differential is large, significant and *not flat*: covered×EU×carbon×year coefficients run from +0.29 (2015) to +0.52 (2019) across 2013–2021, all p<0.001. The triple difference therefore differences out a strong differential pre-trend rather than a stable level, which weakens identification.
 - **The gradient event-study pre-period is not flat.** The covered×EU×year coefficients are large negative and significant throughout 2013–2021 (−1.29 to −2.35, p<0.001), then jump toward zero in 2022 (−0.333, p=0.51) — a level shift rather than a smooth trend continuation.
-- **Sector fixed effects.** With sector fixed effects (E12) the carbon interaction is +0.069 (p=0.43) and the post gradient −0.261 (p=0.47), both statistically zero. Dropping any one sector (E_grad_drop_*) leaves the interaction between +0.006 and +0.183, all insignificant (p ≥ 0.26).
+- **Sector fixed effects.** With sector fixed effects the carbon interaction is +0.069 (p=0.43) and the post gradient −0.261 (p=0.47), both statistically zero. Dropping any one sector (aluminium, cement, electricity, fertilisers, hydrogen, steel) leaves the interaction between +0.006 and +0.183, all insignificant (p ≥ 0.26). These sector-level results are not shown in the tables; full output is available from the author on request.
 
 The pattern is consistent with a shift of EU demand within the covered list toward lower-carbon goods — aligning with the firm-level evidence of Vriz et al. (2026) — but given the non-flat pre-period and the sector-FE results, we label the "reallocation toward cleaner goods" interpretation **suggestive**.
 
 ### 9.5 Interpretation: mechanisms and channels
 
-**(a) The empirical statement.** Post-announcement, we find no evidence of a decline in covered exports to the EU: the point estimate is positive (+0.515 log points) but fragile to the control sample and to design-based inference (§9.3); the reporting-phase increment is ≈ 0 (+0.096, p=0.38); and the negative carbon-intensity gradient (−0.214) is suggestive, not robust (§9.4).
+**(a) The empirical statement.** Post-announcement, we find no evidence of a decline in covered exports to the EU: the point estimate is positive (+0.515 log points) but fragile to the composition of the control sample (§9.3); the reporting-phase increment is ≈ 0 (+0.096, p=0.38); and the negative carbon-intensity gradient (−0.214) is suggestive, not robust (§9.4).
 
 **(b) Candidate mechanisms.** No carbon payment was due in this window, so a compliance-cost-price channel cannot explain a *rise* — but given that the positive estimate itself is not robust, we do not build a mechanism on it. What the data do support is a null on volumes through 2024. If the composition shift toward cleaner covered goods is real (§9.4, suggestive), a plausible reading is a **buyer reallocation channel**: EU importers, anticipating carbon costs and documentation requirements, consolidate purchases from suppliers expected to pass CBAM scrutiny — which is what Vriz et al. (2026) observe at the firm level for Indian steel (high-emission firms cut EU shipments; low-emission firms did not). The reporting phase shows no incremental aggregate effect, consistent with Karuppiah's (2026) finding that responses began *before* payments were due, though our evidence cannot distinguish absorbed compliance costs from absence of any effect.
 
@@ -206,12 +210,12 @@ The pattern is consistent with a shift of EU demand within the covered list towa
 
 - **H1 (negative coverage effect): NOT SUPPORTED in the anticipation window** — no evidence of a decline; the point estimate is positive, though not robustly so (§9.3).
 - **H2 (intensity gradient): PARTIALLY / SUGGESTIVELY SUPPORTED** — negative in the baseline continuous specification (−0.214), but not significant with sector fixed effects and with a non-flat pre-period (§9.4).
-- **H3 (diversion vs contraction): diversion is not the operative margin** — covered non-EU exports did not gain from an EU-specific decline (there is no evidence of one); no extensive-margin exit either (R16).
+- **H3 (diversion vs contraction): diversion is not the operative margin** — covered non-EU exports did not gain from an EU-specific decline (there is no evidence of one); there is no extensive-margin exit within the active margin either (§9.3).
 - **H4 (timing): NOT SUPPORTED** — H4 predicts strengthening during the reporting phase, but the 2024 increment is ≈ 0 (+0.096, p=0.38), and year-by-year only 2022 is significant. Effects do not strengthen with the reporting phase; the placebo passes.
 
 ### 9.7 Practical relevance
 
-For exporters: through the reporting phase, CBAM has not measurably reduced EU demand for covered Indian products, and there is no evidence of extensive-margin exit; preparation effort is about readiness for 2026, not damage control. For government: given that we cannot yet measure an aggregate trade effect reliably, the case for investing in installation-level emissions measurement, negotiating default values, and seeking recognition of India's Carbon Credit Trading Scheme (CCTS) rests on the design of the mechanism (which will price carbon from 2026) rather than on any observed anticipation-phase shock. For financial institutions: if the suggestive intensity gradient firms up with later data, cleaner production lines within covered sectors would be the natural lending focus; at present that signal is not statistically established.
+For exporters: through the reporting phase, CBAM has not measurably reduced EU demand for covered Indian products, and there is no evidence of extensive-margin exit within the active margin; preparation effort is about readiness for 2026, not damage control. For government: given that we cannot yet measure an aggregate trade effect reliably, the case for investing in installation-level emissions measurement, negotiating default values, and seeking recognition of India's Carbon Credit Trading Scheme (CCTS) rests on the design of the mechanism (which will price carbon from 2026) rather than on any observed anticipation-phase shock. For financial institutions: if the suggestive intensity gradient firms up with later data, cleaner production lines within covered sectors would be the natural lending focus; at present that signal is not statistically established.
 
 ---
 
@@ -219,20 +223,20 @@ For exporters: through the reporting phase, CBAM has not measurably reduced EU d
 
 ### 10.1 Conclusion
 
-Using a product × destination × year PPML triple-difference design on 2013–2024 BACI data, this paper examines the EU CBAM's anticipation and reporting phases for India's covered exports. The defensible finding is a null: through 2024, we find *no evidence* that covered exports to the EU declined after the announcement or during the transitional reporting phase — and no extensive-margin exit either. The announcement-window point estimate is positive (+0.515 log points), but it is not robust to control-sample re-draws (five alternative seeds give −0.101 to +0.142, all insignificant) or to design-based inference (wild-cluster bootstrap p=0.223; randomization inference p=0.25), so we do not interpret it as a causal increase. The within-covered-goods carbon-intensity gradient (−0.214) is suggestive of a shift toward cleaner goods but does not survive sector fixed effects. CBAM's early phases have, on this evidence, not yet functioned as an export tax for India; whether composition shifts and what the definitive phase brings remain open questions.
+Using a product × destination × year PPML triple-difference design on 2013–2024 BACI data, this paper examines the EU CBAM's anticipation and reporting phases for India's covered exports. The defensible finding is a null: through 2024, we find *no evidence* that covered exports to the EU declined after the announcement or during the transitional reporting phase, and no extensive-margin exit within the active margin (products India exports somewhere in that year). The announcement-window point estimate is positive (+0.515 log points), but it is not robust to control-sample re-draws (five alternative seeds give −0.101 to +0.142, all insignificant); design-based inference cuts both ways — the wild-cluster bootstrap on the OLS-log counterpart agrees with the clustered standard errors (p=0.012), while a 40-draw randomization test is inconclusive (p=0.25, smallest attainable 0.025) — so we do not interpret the positive estimate as a causal increase. The within-covered-goods carbon-intensity gradient (−0.214) is suggestive of a shift toward cleaner goods but does not survive sector fixed effects. CBAM's early phases have, on this evidence, not yet functioned as an export tax for India; whether composition shifts and what the definitive phase brings remain open questions.
 
 ### 10.2 Policy implications (tied to findings only)
 
 None of the following relies on the fragile positive estimate as a robust finding; they follow from the null result, the mechanism design, and the suggestive composition evidence.
 
-1. **MRV capacity is urgent regardless of the anticipation-phase result** (from the mechanism's design and the suggestive H2 gradient, T4): from January 2026, importers pay for embedded carbon, and default values penalise exporters without installation-level data. Public investment in emissions measurement — especially for MSMEs — is warranted by the regime itself, and would also position Indian exporters to benefit if the tentative shift toward cleaner goods continues.
+1. **MRV capacity is urgent regardless of the anticipation-phase result** (from the mechanism's design and the suggestive H2 gradient, Table 1 column 4): from January 2026, importers pay for embedded carbon, and default values penalise exporters without installation-level data. Public investment in emissions measurement — especially for MSMEs — is warranted by the regime itself, and would also position Indian exporters to benefit if the tentative shift toward cleaner goods continues.
 2. **Negotiate defaults and recognition** (from the default-value regime + the suggestive gradient): with no Indian installation data in EU defaults, Indian exporters wear EU-average-plus penalties; recognition of CCTS carbon prices in the CBAM formula directly reduces the penalty Indian products face. This does not depend on any estimate in this paper.
 3. **Do not panic on simulation-based decline estimates — and do not celebrate the null prematurely** (from H1 vs Goldar et al. 2026, and §9.3): observed anticipation-phase behaviour shows no decline so far, but our estimates lack the precision to rule out moderate effects; prepare for the definitive phase on monitoring, not on either forecast panic or complacency.
-4. **Prepare exporters for 2026** (from the untested payment margin, T2): the reporting phase produced no incremental shock, but certificate payments begin in January 2026 — entirely outside our sample. Contingency support (green finance, product upgrading) should be timed to the definitive phase.
+4. **Prepare exporters for 2026** (from the untested payment margin, Table 1 column 2): the reporting phase produced no incremental shock, but certificate payments begin in January 2026 — entirely outside our sample. Contingency support (green finance, product upgrading) should be timed to the definitive phase.
 
 ### 10.3 Limitations
 
-(i) Post-definitive-phase data are not yet available; the payment margin is untested. (ii) Default embedded emissions are EU-side proxies for Indian installation-level values. (iii) Annual data cannot separate the October 2023 adoption from the January 2024 reporting start. (iv) The gravity covariates exclude RTAs after 2020; destination-year FEs absorb most of what RTAs would capture, but treaty changes in-window are imperfectly handled. (v) Results refer to products; firm exit and welfare effects are outside this design. (vi) HS6 aggregation hides within-product carbon-quality differences; the intensity gradient is a between-product statement. (vii) Part of any announcement-window movement may reflect EU importers front-running the 2026 payment date (anticipatory stock-building); the 2024 point estimate remains positive (+0.51, p=0.073) but the timing splits (§9.3) cannot separate persistence from front-loading, and the positive estimates are themselves not robust (§9.3); firm-level shipment timing data would be needed to settle this. (viii) The EU maintained safeguard measures on steel imports throughout the window; while destination-year and product-year fixed effects absorb their aggregate incidence, their interaction with covered-product composition cannot be fully excluded with product-level data. (ix) The UK's CBAM legislation (2023–2025, application from 2027) means "non-EU destinations" are not perfectly untreated after 2023; this contaminates the counterfactual in a direction that would *bias against* finding positive announcement effects, so the qualitative conclusion is unlikely to flip. (x) The computational estimation sample retains all treated cells and all EU cells, plus a fixed-seed (42) random subset of uncovered non-EU HS6 products equal to three times the number of covered non-EU products (T9 provides the all-EU check, and — critically — the baseline estimate is sensitive to this seed, §9.3, which is why we do not interpret the positive point estimate as a robust causal effect). (xi) The panel is zero-filled within the active margin (products India exports somewhere in year t × destinations India exports to in year t): a covered product that exits *all* destinations in a year never enters the sample, so global extensive-margin exit is outside the design, which biases the design against finding declines.
+(i) Post-definitive-phase data are not yet available; the payment margin is untested. (ii) Default embedded emissions are EU-side proxies for Indian installation-level values. (iii) Annual data cannot separate the October 2023 adoption from the January 2024 reporting start. (iv) The gravity covariates exclude RTAs after 2020; destination-year FEs absorb most of what RTAs would capture, but treaty changes in-window are imperfectly handled. (v) Results refer to products; firm exit and welfare effects are outside this design. (vi) HS6 aggregation hides within-product carbon-quality differences; the intensity gradient is a between-product statement. (vii) Part of any announcement-window movement may reflect EU importers front-running the 2026 payment date (anticipatory stock-building); the 2024 point estimate remains positive (+0.51, p=0.073) but the timing splits (§9.3) cannot separate persistence from front-loading, and the positive estimates are themselves not robust (§9.3); firm-level shipment timing data would be needed to settle this. (viii) The EU maintained safeguard measures on steel imports throughout the window; while destination-year and product-year fixed effects absorb their aggregate incidence, their interaction with covered-product composition cannot be fully excluded with product-level data. (ix) The UK's CBAM legislation (2023–2025, application from 2027) means "non-EU destinations" are not perfectly untreated after 2023; this contaminates the counterfactual in a direction that would *bias against* finding positive announcement effects, so the qualitative conclusion is unlikely to flip. (x) The computational estimation sample retains all treated cells and all EU cells, plus a fixed-seed (42) random subset of uncovered non-EU HS6 products equal to three times the number of covered non-EU products (the EU-only check in the appendix provides the all-EU comparison, and — critically — the baseline estimate is sensitive to this seed, §9.3, which is why we do not interpret the positive point estimate as a robust causal effect). (xi) The panel is zero-filled within the active margin (products India exports somewhere in year t × destinations India exports to in year t): a covered product that exits *all* destinations in a year never enters the sample, so global extensive-margin exit is outside the design, which biases the design against finding declines.
 
 ### 10.4 Future research gaps
 
@@ -245,21 +249,13 @@ None of the following relies on the fragile positive estimate as a robust findin
 ---
 
 
-## Declaration on the use of AI
-
-<!-- TODO(human author): complete this disclosure with the actual tools, dates and scope of use, per the target journal's policy. -->
-
-In preparing this manuscript, AI-based tools were used for [TODO: describe — e.g., literature search assistance, code drafting for the replication pipeline, language editing]. All data, estimates and tables derive from the replication pipeline in `code/` and `output/`; the author [TODO: specify] reviewed and verified all results and takes full responsibility for the content. No AI tool was used to generate data or results.
-
 ## 11. References
-
-<!-- TODO(human author): the contact email tenalirama.krishna125@gmail.com does not match the author name (Satvik Gupta) and must be corrected before submission. -->
 
 Antimiani, A., Costantini, V., Martini, C., Salvatici, L., & Tommasino, M. C. (2013). Assessing alternative solutions to carbon leakage. *Energy Economics, 36*, 299–311. https://doi.org/10.1016/j.eneco.2012.08.042
 
 Bellora, C., & Fontagné, L. (2023). EU in search of a Carbon Border Adjustment Mechanism. *Energy Economics, 123*, 106673. https://doi.org/10.1016/j.eneco.2023.106673
 
-Böhringer, C., Dube, I., Fischer, C., & Rutherford, T. F. (2026). Border carbon adjustments revisited (CESifo Working Paper No. 12751). Munich: CESifo.
+Böhringer, C., Dube, I., Fischer, C., & Rutherford, T. F. (2026). Border carbon adjustments revisited (CESifo Working Paper; also World Bank Policy Research Working Paper No. 11500). https://doi.org/10.65864/txmg55siv6
 
 Branger, F., & Quirion, P. (2014). Would border carbon adjustments prevent carbon leakage and heavy industry competitiveness losses? Insights from a meta-analysis of recent economic studies. *Ecological Economics, 99*, 29–39. https://doi.org/10.1016/j.ecolecon.2013.12.010
 
@@ -279,7 +275,7 @@ European Commission. (2026). *Default values for the definitive period* (Impleme
 
 European Union. (2023). Regulation (EU) 2023/956 establishing a carbon border adjustment mechanism. *Official Journal of the European Union*, L 130, 16.5.2023.
 
-European Union. (2025). Regulation (EU) 2025/2083 as regards simplifying and strengthening CBAM. *Official Journal of the European Union*, L, 2025/2083, 9.10.2025.
+European Union. (2025). Regulation (EU) 2025/2083 of 8 October 2025 as regards simplifying and strengthening CBAM. *Official Journal of the European Union*, L, 2025/2083, 17.10.2025. https://eur-lex.europa.eu/eli/reg/2025/2083/oj
 
 Fajgelbaum, P. D., Goldberg, P. K., Kennedy, P. J., & Khandelwal, A. K. (2020). The return to protectionism. *Quarterly Journal of Economics, 135*(1), 1–55. https://doi.org/10.1093/qje/qjz036
 
@@ -287,13 +283,13 @@ Fontagné, L., & Schubert, K. (2023). The economics of border carbon adjustment:
 
 Gaulier, G., & Zignago, S. (2010). BACI: International trade database at the product-level. The 1994–2007 version (CEPII Working Paper No. 2010-23).
 
-Goldar, A., Goldar, B., Abhishek, K., Yadav, S., & Bhattacharya, P. (2026). Carbon Border Adjustment Mechanism (CBAM): Impact on India's steel exports to the EU and carbon tax incidence (ICRIER Working Paper No. 433). https://icrier.org/pdf/Carbon-Border-Adjustment-Mechanism.pdf
+Goldar, A., Goldar, B., Abhishek, K., Yadav, S., & Bhattacharya, P. (2026). Carbon Border Adjustment Mechanism (CBAM): Impact on India's steel exports to the EU and carbon tax incidence (ICRIER Working Paper No. 433). https://icrier.org/publications/carbon-border-adjustment-mechanism-cbam-impact-on-indias-steel-exports-to-the-eu-and-carbon-tax-incidence/
 
 Karuppiah, P. (2026). Does the EU Carbon Border Adjustment Mechanism reduce India's engineering exports? Evidence from monthly product-level data [Preprint]. Research Square. https://doi.org/10.21203/rs.3.rs-11406718/v1
 
 Keen, M., & Kotsogiannis, C. (2014). Coordinating climate and trade policies: Pareto efficiency and the role of border tax adjustments. *Journal of International Economics, 94*(1), 119–128. https://doi.org/10.1016/j.jinteco.2014.03.002
 
-Kumar, D., & Sen, S. (2025). Environmental regulations and pollution-intensive goods exports: Direction of India's trade specialization with CBAM on the horizon. *Climate Policy, 26*(3), 368–383. https://doi.org/10.1080/14693062.2025.2507220
+Rai, D., & Sen, S. (2025). Environmental regulations and pollution-intensive goods exports: Direction of India's trade specialization with CBAM on the horizon. *Climate Policy, 26*(3), 368–383. https://doi.org/10.1080/14693062.2025.2507220
 
 Kumari, N., & Ganguly, S. (2025). Destination-country CBAM scores, environmental performance, and India's exports: A PPML gravity approach. *Indian Economic Review, 60*(2), 259–269. https://doi.org/10.1007/s41775-026-00264-8
 
@@ -311,6 +307,6 @@ Zhong, J., & Pei, J. (2022). Beggar thy neighbor? On the competitiveness and wel
 
 ## Appendix: Tables and Figures
 
-Figures 1–3 and estimation Tables T1–T9 are reproduced below from the project output files. Descriptive tables D2–D4 and the underlying CSVs are in the replication archive (`output/tables/`).
+Figures 1–3 and the appendix tables report the full estimation output.
 
-*Reproducibility: `code/01_build_treatment.py` → `02_extract_gravity.py` → `03_build_panel.py` → `05_descriptives.py` → `04_estimate.py` (with `04b_placebo_clean.py` for Table T6), run on raw files in `data/raw/` (BACI V202601, CEPII Gravity V202211, WDI 18-Nov-2026, CBAM regulation text, Commission default values Excel of 6 Aug 2026).*
+*Reproducibility: the analysis uses the reconciled CEPII BACI international trade database (HS12 revision, release V202601, 2012–2024; estimation restricted to 2013–2024, India as exporter), the CEPII Gravity database (V202211) for pair-level gravity covariates, World Bank World Development Indicators (November 2026 download) for GDP and population, Annex I of Regulation (EU) 2023/956 parsed from the official text for product coverage, and the Commission's definitive-period default embedded-emission values (Implementing Regulation (EU) 2025/2621 as corrected by Implementing Regulation (EU) 2026/1740; India sheet, 283 CN8 lines aggregated to HS6 means). The estimation sample is constructed at the HS6 product × destination × year level: all EU destinations and all covered products are retained, plus a random subset of uncovered non-EU products equal to three times the number of covered non-EU products (baseline seed 42; alternative seeds and 10× control samples reported in the sensitivity table); zero trade is filled within the active margin. Estimates use PPML with product-year and destination-year fixed effects (Python, with the `pyfixest` package); wild-cluster bootstrap and randomization inference follow the procedures described in §9.3 with the seeds reported alongside each result. All code and data are available from the author on request.*

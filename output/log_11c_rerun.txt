@@ -1,0 +1,21 @@
+rows 1061337 clusters 5097
+WCR11-Webb6 boot 100 p so far 0.31
+WCR11-Webb6 boot 200 p so far 0.27
+WCR11-Webb6 boot 300 p so far 0.29
+WCR11-Webb6 boot 400 p so far 0.285
+WCR11-Webb6 boot 500 p so far 0.298
+WCR11-Webb6 boot 600 p so far 0.31333333333333335
+WCR11-Webb6 boot 700 p so far 0.32857142857142857
+WCR11-Webb6 boot 800 p so far 0.3275
+WCR11-Webb6 boot 900 p so far 0.33111111111111113
+WILD CLUSTER BOOTSTRAP (WCR11-Webb6, null imposed): t_obs=2.5394, p=0.3390, B=999, mean tb=2.369, sd tb=0.402
+WCR11-Rademacher boot 100 p so far 0.0
+WCR11-Rademacher boot 200 p so far 0.0
+WCR11-Rademacher boot 300 p so far 0.0
+WCR11-Rademacher boot 400 p so far 0.0
+WCR11-Rademacher boot 500 p so far 0.0
+WCR11-Rademacher boot 600 p so far 0.0
+WCR11-Rademacher boot 700 p so far 0.0
+WCR11-Rademacher boot 800 p so far 0.0
+WCR11-Rademacher boot 900 p so far 0.0
+WILD CLUSTER BOOTSTRAP (WCR11-Rademacher, null imposed): t_obs=2.5394, p=0.0010, B=999, mean tb=2.539, sd tb=0.000

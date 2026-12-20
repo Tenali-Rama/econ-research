@@ -1,6 +1,28 @@
 # Citation check — CBAM & India paper
 
-Date: 2026-12-20. Method: Crossref REST API and DOI resolution (`doi.org`, CSL-JSON) via automated fetch. Web search was unavailable during this check (search API returned HTTP 402), so non-DOI items (working papers, datasets, regulations) were checked against the publisher/official sites where reachable; the rest are marked unverified and listed for the human author. No reference text was edited on the basis of this check alone; discrepancies are flagged in the notes column.
+Date: 2026-12-20 (second pass). Method: Crossref REST API, DOI resolution (`doi.org`, CSL-JSON), OpenAlex, EUR-Lex (CELEX pages fetched directly), ICRIER publications pages, World Bank blog/site search. Web search API remained unavailable (HTTP 402).
+
+## Still unverified (do not edit silently)
+
+1. **Böhringer et al. (2026), CESifo Working Paper number "12751"**: the paper itself is now **verified** (CESifo Working Papers, DOI 10.65864/txmg55siv6, authors Böhringer, Dube, Fischer, Rutherford, issued 2026-06-15; also World Bank Policy Research Working Paper 11500, DOI 10.1596/1813-9450-11500), but no source reachable from here confirms the specific number 12751. The reference in the paper was updated to cite the verified DOIs and drop the unconfirmed number.
+2. **Vaios Triantafyllou / World Bank blog on CBAM and India exporters**: could not identify. Searches of World Bank blogs (three queries), worldbank.org site search and OpenAlex (author search "Triantafyllou"; title search "carbon border adjustment India" 2024–2026) returned no such author or piece. **Listed for the human author** — if you have the link, send it and the literature review will be updated. No wording was changed on the basis of an unverifiable item.
+
+## Results of this pass
+
+| Reference | Status | Evidence | Action taken |
+|---|---|---|---|
+| Kumar & Sen (2025), *Climate Policy* 26(3), 368–383 | **Byline confirmed wrong** | Crossref record for DOI 10.1080/14693062.2025.2507220 (fetched 2026-12-20): authors are **Dhananjay Rai** (IIT Roorkee, first) and **Subir Sen** (IIT Roorkee); journal, volume 26, issue 3, pages 368–383, online 2025-05-20, print issue 2026-03-16 all match | Reference list and in-text citation changed to **Rai, D., & Sen, S. (2025)** in paper.tex and paper.md (authoritative Crossref/publisher record) |
+| Böhringer, Dube, Fischer & Rutherford (2026) | **Verified** (number not) | CESifo record: DOI 10.65864/txmg55siv6, "Border Carbon Adjustments Revisited", CESifo Working Papers, 2026-06-15; Crossref: WB PRWP 11500 (DOI 10.1596/1813-9450-11500); OpenAlex shows both | Reference updated: "(CESifo Working Paper; also World Bank Policy Research Working Paper No. 11500)" + DOI; unconfirmed "No. 12751" removed |
+| Goldar et al. (2026), ICRIER WP 433 | **Verified** | ICRIER Working Papers listing: WP 433, June 2026, "Carbon Border Adjustment Mechanism (CBAM): Impact on India's Steel Exports to the EU and Carbon Tax Incidence", authors Amrita Goldar, Bishwanath Goldar, Kumar Abhishek, Sunishtha Yadav, Poulomi Bhattacharya (URL: icrier.org/publications/carbon-border-adjustment-mechanism-cbam-impact-on-indias-steel-exports-to-the-eu-and-carbon-tax-incidence/) | Reference URL updated to the publication page; author list matches our citation |
+| Regulation (EU) 2025/2083 | **Verified, date corrected** | EUR-Lex CELEX 32025R2083 (fetched 2026-12-20): adopted 8 October 2025, published OJ L, 2025/2083, **17.10.2025** | Paper said "9.10.2025"; corrected to 17.10.2025 and OJ reference formatted |
+| Implementing Regulation (EU) 2025/2621 | **Verified** | EUR-Lex CELEX 32025R2621: "of 16 December 2025 laying down rules for the application of Regulation (EU) 2023/956…", OJ L, 2025/2621, 31.12.2025 | No change needed (paper cites it without OJ date) |
+| Implementing Regulation (EU) 2026/1740 | **Verified** | EUR-Lex CELEX 32026R1740: "Implementing Regulation (EU) 2026/1740 of 20 July 2026 **correcting** Implementing Regulation (EU) 2025/2621 as regards Annexes I and IV thereto", OJ L, 2026/1740, 31.7.2026 | No change needed |
+
+---
+
+# First pass (2026-12-20 morning) — reference-by-reference status
+
+Method: Crossref REST API and DOI resolution (`doi.org`, CSL-JSON) via automated fetch. Web search was unavailable during this check (search API returned HTTP 402), so non-DOI items (working papers, datasets, regulations) were checked against the publisher/official sites where reachable; the rest are marked unverified and listed for the human author. No reference text was edited on the basis of this check alone; discrepancies are flagged in the notes column.
 
 | Reference | Status | DOI / URL check | Notes |
 |---|---|---|---|
