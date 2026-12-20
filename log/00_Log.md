@@ -59,6 +59,29 @@ Ground rule: never invent references, data or results. All results come from cod
 - Clustering by product (robustness destination): policy varies within product across destinations; product-level errors correlated via Indian supply shocks.
 - T9 EU-only: checks the result is not an artifact of the computational control sample.
 
+## 2026-12-20 — Revision: honest reporting of sensitivity results (branch `revision-honest-reporting`)
+
+All numbers below come from `output/tables/` and `output/log_*.txt`; no estimate was changed or re-run.
+
+1. **Added the previously omitted robustness results** to `paper/paper.tex` (new Table 3, "Sensitivity of the announcement-window estimate") and mirrored in `paper/paper.md` (§9.3):
+   - Control-sample seed re-draws: I_seed_1/7/101/202/303 (did22 = 0.002, 0.020, 0.142, −0.101, 0.053; all p ≥ 0.47).
+   - 10× control samples: I12_ctrl10x_seed1/2/3 (0.031, 0.166, 0.163; all p ≥ 0.31).
+   - Wild-cluster bootstrap: I04_wildboot_OLS (t_obs = 2.54, p = 0.223).
+   - Randomization inference: I05_RI_summary (p = 0.25, 40 draws; flagged as approximate).
+   - Extensive-margin LPM: R16_extensive_LPM (−0.0077, p = 0.24).
+   - War/energy-shock control: R08_war_control (did22 = 0.590, p = 0.004).
+   - Timing splits: R13 (did24 = 0.456, p = 0.016), R14 (did23 = 0.434, p = 0.032), R15 (did22 = 0.516, p = 0.003; did23 ≈ 0).
+   Why: the headline +0.515 is sensitive to the seed-42 control draw; the paper previously omitted this.
+2. **Reframed claims to match the evidence** (abstract, highlights, §7.2–7.4 tex / §9 md, conclusion): the defensible finding is now "no evidence that covered exports to the EU fell"; the positive point estimate is explicitly flagged as not robust to control redraws or wild-bootstrap/RI inference. Removed "+67% relative to counterfactual" as a headline (only a qualified mention remains, immediately flagged as not robust). Removed "clean pre-trends" language (2020 coefficient −0.224, SE 0.309; 2022 p=0.050; 2023 p=0.20 per T5_event_study). Sources: T5_event_study, T1/T2.
+3. **H4 scorecard changed to NOT SUPPORTED** (2024 increment +0.096, p=0.38 per T2_baseline_rep; H4 predicted strengthening in the reporting phase). H1 changed from REJECTED to NOT SUPPORTED; H2 downgraded to partially/suggestively supported.
+4. **Carbon-gradient section downgraded to "suggestive"** (§7.4 tex / §9.4 md): E11_event_gradient pre-period is not flat (cov_eu −1.29 to −2.35, p<0.001, 2013–2021; cov_eu_c control +0.29 to +0.52 pre-period, all p<0.001); the +0.439 covered×EU×carbon control is explained as netting out a pre-existing differential trend; E12_gradient_sectorFE (cov_eu_c +0.069, p=0.43; cov_post −0.261, p=0.47) and all six E_grad_drop_* checks (+0.006 to +0.183, all p ≥ 0.26) reported.
+5. **Policy implications (§8.2 tex / §10.2 md) rewritten** so none relies on +0.515 as a robust finding; each implication now rests on the mechanism design, the null, or explicitly suggestive evidence.
+6. **Novelty softened**: "first study" → "to our knowledge, among the first" (abstract, contributions, gap §4.6/§6.6).
+7. **Clean-ups**: removed all "professor-required structure" / "professor's rule" wording from tex and md. Reference list: inserted paragraph breaks between `\findent` entries so each reference renders as its own hanging-indent paragraph (previously one run-on block). Added AI-use disclosure paragraph (placeholder, TODO for human author) to both files. TODO comments added for the email that does not match the author name (name/email left unchanged). Kept Vriz et al. (2026) as is.
+8. **Citation check**: new `docs/citation_check.md` — one row per reference with verified/unverified status and DOI checks (Crossref/doi.org; web search was unavailable, HTTP 402). Discrepancies flagged, not silently edited: Kumar & Sen 2025 (Crossref byline is Rai & Sen), Böhringer et al. CESifo WP (unverified), Goldar ICRIER WP 433 (unverified), Reg. 2025/2083 (unverified). Vriz et al. 2026 independently confirmed (Nature Climate Change 16(6), 737–741).
+9. **Build**: paper.tex rebuilt with pdflatex (twice); document class 12pt→11pt and margins 2.5→2.2 cm to keep the paper within 13–15 pages after the added robustness content (now 15 pages; was 13). Figures verified rendering (3 images), no LaTeX errors. `paper/CBAM_India_Paper.pdf` deleted; `paper/paper.pdf` is the single PDF. `paper/CBAM_India_Paper.docx` regenerated via `code/06_to_docx.py` from the updated `paper.md`.
+10. **Not done / open**: RI draws limited to 40 (log_11 output); docx still uses the generic md converter (tables not journal-styled); the four citation items above need human verification.
+
 ## Hostile referee pass (2026-11-18) — 10 objections and dispositions
 1. Sample restriction (D12) biases FE → T9 all-EU check added; all treated cells retained; disclosed.
 2. Anticipatory stock-piling before 2026 → mechanism (b) rewritten; 2024 persistence noted; firm-data follow-up listed (future research 2).
