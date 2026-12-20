@@ -126,3 +126,8 @@ All numbers below come from `output/tables/` and `output/log_*.txt`; no estimate
 - Keywords: "anticipation effects" replaced by "null result".
 - docs/citation_check.md: Triantafyllou removed from "Still unverified"; verification details recorded.
 - Rebuilt paper.pdf (pdflatex ×2) and docx; verification greps repeated (clean).
+
+## 2026-12-20 (follow-up round 3) — plain-language answer qualified (append-only)
+
+- §(d) "Plain language for the policymaker" in paper.tex and paper.md now scopes the answer to the product (HS6 × destination) level and adds one sentence noting that firm-level evidence points to contraction among exposed firms (Triantafyllou 2026: EU export-line discontinuation with only ~one fifth offset by diversion; Vriz et al. 2026: high-emission steel firms cutting EU shipments). No estimates changed.
+- Rebuilt paper.pdf (pdflatex ×2) and docx; verification greps re-run (clean: no TODO/professor/old email//home//.py/internal IDs; figures render).
