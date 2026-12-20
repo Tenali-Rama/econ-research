@@ -1,0 +1,61 @@
+I01_cluster_hs6 SKIP (exists)
+I02_cluster_iso3 SKIP (exists)
+I03_cluster_twoway SKIP (exists)
+wildboottest (OLS log-linear, cluster hs6)...
+Traceback (most recent call last):
+  File "/home/ubuntu/projects/econ-research/code/11_partA_inference.py", line 80, in <module>
+    wb = mols.wildboottest(param='did22', reps=999, cluster='hs6',
+                           weights_type='webb', impose_null=True, seed=42)
+  File "/home/ubuntu/projects/econ-research/venv/lib/python3.14/site-packages/pyfixest/estimation/models/feols_.py", line 1214, in wildboottest
+    _Y, _X, _xnames = self._model_matrix_one_hot()
+                      ~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/ubuntu/projects/econ-research/venv/lib/python3.14/site-packages/pyfixest/estimation/models/feols_.py", line 1518, in _model_matrix_one_hot
+    Y, X = formulaic.Formula(fml_dummies).get_model_matrix(
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "/home/ubuntu/projects/econ-research/venv/lib/python3.14/site-packages/formulaic/formula.py", line 121, in __call__
+    return cls.from_spec(
+           ~~~~~~~~~~~~~^
+        cast(FormulaSpec, root),
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+        context=_context,
+        ^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/ubuntu/projects/econ-research/venv/lib/python3.14/site-packages/formulaic/formula.py", line 166, in from_spec
+    .get_terms(spec, context=context)
+     ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/projects/econ-research/venv/lib/python3.14/site-packages/formulaic/parser/types/formula_parser.py", line 226, in get_terms
+    return self.parse(formula, target=self.Target.TERMS, context=context)
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/projects/econ-research/venv/lib/python3.14/site-packages/formulaic/parser/types/formula_parser.py", line 122, in parse
+    out = tokens = self.get_tokens_from_formula(formula, context=context)
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/projects/econ-research/venv/lib/python3.14/site-packages/formulaic/parser/parser.py", line 145, in get_tokens_from_formula
+    tokens = list(
+        insert_tokens_after(
+    ...<6 lines>...
+        )
+    )
+  File "/home/ubuntu/projects/econ-research/venv/lib/python3.14/site-packages/formulaic/parser/utils.py", line 199, in insert_tokens_after
+    tokens = list(tokens)
+  File "/home/ubuntu/projects/econ-research/venv/lib/python3.14/site-packages/formulaic/parser/utils.py", line 153, in replace_tokens
+    for token in tokens:
+                 ^^^^^^
+  File "/home/ubuntu/projects/econ-research/venv/lib/python3.14/site-packages/formulaic/parser/algos/sanitize_tokens.py", line 21, in sanitize_tokens
+    token.token = sanitize_python_code(token.token)
+                  ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "/home/ubuntu/projects/econ-research/venv/lib/python3.14/site-packages/formulaic/parser/algos/sanitize_tokens.py", line 31, in sanitize_python_code
+    expr = format_expr(
+        sanitize_variable_names(expr, {}, aliases, template="_formulaic_{}")
+    )
+  File "/home/ubuntu/projects/econ-research/venv/lib/python3.14/site-packages/formulaic/utils/code.py", line 15, in format_expr
+    code = ast.parse(expr, mode="eval") if isinstance(expr, str) else expr
+           ~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/ast.py", line 46, in parse
+    return compile(source, filename, mode, flags,
+                   _feature_version=feature_version, optimize=optimize)
+  File "<unknown>", line 1
+    C( hs6:year )
+          ^
+SyntaxError: invalid syntax

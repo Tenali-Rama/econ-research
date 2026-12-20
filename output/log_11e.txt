@@ -1,0 +1,25 @@
+/home/ubuntu/projects/econ-research/code/11e_ctrl10x.py:27: UserWarning: 182343 observations removed because of separation.
+  m = pf.fepois('v_th_usd ~ did22 + cov_eu | hs6^year + iso3^year'.replace('^', ':'),
+========================================
+I12_ctrl10x_seed1 rows 5778277
+             Estimate  Std. Error   t value  Pr(>|t|)      2.5%     97.5%
+Coefficient                                                              
+did22        0.030776    0.159640  0.192781  0.847130 -0.282112  0.343663
+cov_eu       0.309594    0.237692  1.302502  0.192745 -0.156273  0.775461
+/home/ubuntu/projects/econ-research/code/11e_ctrl10x.py:27: UserWarning: 170529 observations removed because of separation.
+  m = pf.fepois('v_th_usd ~ did22 + cov_eu | hs6^year + iso3^year'.replace('^', ':'),
+========================================
+I12_ctrl10x_seed2 rows 5761578
+             Estimate  Std. Error   t value  Pr(>|t|)      2.5%     97.5%
+Coefficient                                                              
+did22        0.166483    0.165004  1.008967  0.312991 -0.156918  0.489885
+cov_eu       0.197410    0.244466  0.807516  0.419369 -0.281734  0.676554
+/home/ubuntu/projects/econ-research/code/11e_ctrl10x.py:27: UserWarning: 158105 observations removed because of separation.
+  m = pf.fepois('v_th_usd ~ did22 + cov_eu | hs6^year + iso3^year'.replace('^', ':'),
+========================================
+I12_ctrl10x_seed3 rows 5780978
+             Estimate  Std. Error   t value  Pr(>|t|)      2.5%     97.5%
+Coefficient                                                              
+did22        0.162659    0.161917  1.004583  0.315098 -0.154692  0.480010
+cov_eu       0.154003    0.239583  0.642797  0.520356 -0.315570  0.623577
+DONE 12

@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CBAM Paper: Prompt Checklist</title>
+<style>
+:root{--bg:#f7f6f2;--card:#fff;--ink:#1d2330;--mute:#5d6578;--line:#d9d9d2;--acc:#1f4e8c;--accbg:#e6eefa;--new:#7a2e0e;--newbg:#fbe9df;--ok:#2d6a4f}
+@media (prefers-color-scheme:dark){:root{--bg:#14171d;--card:#1c2029;--ink:#e8eaf0;--mute:#9aa3b5;--line:#2e3442;--acc:#8ab4f8;--accbg:#22314a;--new:#f2a37c;--newbg:#3a2418;--ok:#7bd3a0}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,Segoe UI,sans-serif}
+header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:10px 16px}
+h1{font:600 1.15rem Georgia,serif;margin:0}
+.bar{height:6px;background:var(--line);border-radius:3px;margin:8px 0 4px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--ok);transition:width .25s}
+.row{display:flex;justify-content:space-between;align-items:center;font-size:.85rem;color:var(--mute);gap:8px}
+button{font:inherit;cursor:pointer}
+.ghost{background:none;border:1px solid var(--line);color:var(--mute);border-radius:6px;padding:2px 10px;font-size:.8rem}
+main{max-width:760px;margin:0 auto;padding:16px}
+.intro{background:var(--accbg);border-radius:8px;padding:12px 14px;font-size:.92rem;margin-bottom:20px}
+.intro li{margin:2px 0}
+section{margin:0 0 28px}
+section h2{font:600 1.25rem Georgia,serif;margin:0 0 6px}
+.meta{border-left:4px solid var(--acc);background:var(--card);padding:8px 12px;border-radius:0 6px 6px 0;font-size:.9rem;margin-bottom:10px}
+.meta b.new{background:var(--newbg);color:var(--new);padding:1px 7px;border-radius:4px}
+.meta b.same{background:var(--accbg);color:var(--acc);padding:1px 7px;border-radius:4px}
+.p{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:10px 12px;margin-bottom:8px}
+.top{display:flex;gap:10px;align-items:center}
+.top input{width:20px;height:20px;flex:none;accent-color:var(--ok)}
+.top label{flex:1;font-weight:600;cursor:pointer}
+.copy{background:var(--acc);color:var(--bg);border:0;border-radius:6px;padding:5px 12px;font-size:.85rem;flex:none}
+.copy.done{background:var(--ok)}
+pre{white-space:pre-wrap;word-wrap:break-word;margin:8px 0 0;font:.88rem/1.5 ui-monospace,Menlo,Consolas,monospace;color:var(--ink);background:var(--bg);border-radius:6px;padding:8px 10px}
+.p.checked .top label{text-decoration:line-through;color:var(--mute)}
+.p.checked pre{opacity:.5}
+.note{font-size:.82rem;color:var(--mute);margin:6px 0 0}
+:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+</style>
+</head>
+<body>
+<header>
+  <div class="row"><h1>CBAM Paper: Prompt Checklist</h1><button class="ghost" id="reset">Reset ticks</button></div>
+  <div class="bar"><i id="fill"></i></div>
+  <div class="row"><span id="count">0 of 0 done</span><span>Progress saves in this browser</span></div>
+</header>
+<main>
+  <div class="intro">
+    <b>How to use</b>
+    <ul>
+      <li>Go in order. Each section is one Z.ai chat. Open the chat type shown, copy a prompt, tick it when done.</li>
+      <li>Replace anything in [square brackets] before sending.</li>
+      <li>Keep a log file (decisions, sources, method reasons). Paste it at the start of every new chat.</li>
+      <li>Verify every citation, number and result yourself. Never paste invented references into the paper.</li>
+    </ul>
+  </div>
+  <div id="app"></div>
+</main>
+<script>
+var LOGP = "Update my project log. In 8 bullets max, list decisions made in this chat, sources used, methods chosen with one-line reasons, and open questions. I will paste this into my log file.";
+var G = [
+{t:"Chat 0: Setup", w:"new", a:"Attach: 01_Project_Context.md and 02_Step_by_Step_Plan.md as project sources.", p:[
+["Set the role (project instructions)","Act as a co-author in international trade and environmental economics for a publishable paper. Be critical and concise (bullets). Never invent references, data or results. Mark anything unverified as 'to verify'. Justify every method in one line. Follow the 11-part structure in the project context file."],
+["Confirm understanding","Read both project files. In 10 bullets, summarise the task, the professor's structure, and his expectations on gap, theory, methods and interpretation. List any ambiguity I should resolve."],
+["Lock the scope","Propose a tight scope for the CBAM and Indian exports paper: policy dates to treat as treatment, covered sectors (HS codes), destination markets, unit of analysis and years. Give 2 options with trade-offs, then recommend one."],
+["Log update",LOGP]]},
+{t:"Chat 1: Gap, questions, hypotheses", w:"new", a:"Paste: your log. Keep the project files attached.", p:[
+["Candidate research questions","Give 5 candidate research questions on CBAM and the export performance of carbon-intensive Indian industries. For each: testable form, data needed, likely method, risk. Rank by feasibility and novelty."],
+["Search plan","Write 20 keyword strings for Google Scholar, SSRN, RePEc, NBER, ICRIER, CSEP, CEEW and TERI to check whether my question [chosen question] is already answered. Group them by theme."],
+["Gap table","Here are my search findings: [paste titles, abstracts or notes]. Build a gap table with columns: study, country, data, period, method, finding, what it misses. Then classify the gaps as theoretical, empirical, data, policy or method."],
+["Novelty statement","Using the gap table, state my novelty separately for (a) data, (b) method, (c) India context. Flag where a reviewer could say it is not new, and how to defend."],
+["Hypotheses","Write 2 to 3 testable hypotheses for [chosen question]. Each must follow from a named theory, state the expected sign, and name the variable that tests it."],
+["Log update",LOGP]]},
+{t:"Chat 2: Literature review", w:"new", a:"Paste: log and gap table. Upload the PDFs you have actually downloaded.", p:[
+["Theme structure","Propose a literature review structure by theme (carbon leakage and pollution havens, environmental regulation and trade, CBAM studies, gravity and policy evaluation methods). For each theme list what I must cover and the search terms to find it."],
+["Paper extraction","For each uploaded paper give: research question, data, method, key result, limitation, and relevance to my study. Use only the PDF text. If something is not in the PDF, say 'not stated'."],
+["Theme synthesis","Write the [theme name] section of the review from the extractions above. Compare findings, show disagreements, and end with what is missing. Cite only papers I uploaded or pasted."],
+["Global vs India","Draft a section contrasting global evidence with India-specific evidence on carbon-related trade measures. State clearly what is missing for India."],
+["Gap paragraph","Write one closing paragraph of the literature review that leads directly to my research gap and hypotheses."],
+["Citation audit","List every citation in the review. For each, say whether it came from an uploaded file or from your memory. Mark memory-based ones 'to verify' so I can check them."],
+["Log update",LOGP]]},
+{t:"Chat 3: Theory and framework", w:"new", a:"Paste: log, hypotheses, literature gap paragraph.", p:[
+["Theory options","Compare candidate theories for linking CBAM to export performance: pollution haven, Heckscher-Ohlin with environmental endowments, gravity trade costs, Porter hypothesis, Melitz heterogeneous firms. For each: mechanism, prediction for my hypotheses, weakness."],
+["Conceptual framework","Draft a conceptual framework as a text diagram: CBAM, cost shock, carbon intensity, export price and volume, diversion or decarbonisation. Explain each arrow in one line and the moderating factors."],
+["Simple model (optional)","Derive a simple model where the CBAM cost scales with embedded emissions per unit and exports respond via trade elasticity. Show the testable prediction. Keep algebra minimal and explain the intuition."],
+["Hypothesis map","Make a table: hypothesis, theory behind it, expected sign, variable that tests it, equation term it maps to."],
+["Write the section","Write the Theoretical Underpinning and Conceptual Framework section (about 700 words) from the above."],
+["Log update",LOGP]]},
+{t:"Chat 4: Data", w:"new", a:"Paste: log and chosen scope.", p:[
+["Variable and source list","List every variable I need (exports by HS6, destination, year, gravity controls, carbon intensity, treatment indicators). For each give the best source (BACI, Comtrade, TradeStat, CEPII Gravity, WDI, EXIOBASE, EU default values), coverage, and download method."],
+["Data dictionary","Create a data dictionary for the merged dataset: variable name, definition, unit, source, transformation, expected missing values."],
+["Cleaning code","Write [Python or Stata] code to clean and merge these files: [list files and columns]. Handle HS revision concordance, zero trade flows, currency and unit consistency. Add checks that print row counts after each step."],
+["Treatment construction","Show how to build the treatment variables: covered vs uncovered HS codes, EU vs other destinations, post-announcement and post-transitional periods, and continuous carbon intensity. Justify each choice."],
+["Data section","Write the Data Sources section from the above, including limitations (short post period, proxy carbon intensity)."],
+["Log update",LOGP]]},
+{t:"Chat 5: Methodology", w:"new", a:"Paste: log, hypothesis map, data dictionary.", p:[
+["Estimating equations","Write the baseline PPML gravity equation, the triple-difference specification, the event-study specification, and the continuous-treatment specification. Define every term and the fixed effects."],
+["Method justification","For each method above, give a one-line justification and the main alternative I rejected and why. Write it so a policymaker or referee accepts it."],
+["Time-series tests","State when I need stationarity tests (IPS, CIPS), cointegration tests (Pedroni, Westerlund) or ARDL, and when fixed vs random vs pooled effects with a Hausman test. Give a decision tree matched to my panel dimensions."],
+["Robustness plan","List 8 robustness checks (placebo timing, alternative carbon measures, alternative aggregation, leave-one-destination-out, clustering, synthetic DiD or control). For each, say what concern it answers."],
+["Methodology section","Write the Research Methodology section (about 800 words) with equations, identification assumptions and tests."],
+["Log update",LOGP]]},
+{t:"Chat 6: Running the analysis", w:"new", a:"Paste: log, equations, data dictionary. Run all code yourself, then paste output back.", p:[
+["Baseline code","Write [Python or Stata] code for the baseline PPML gravity model with exporter-year, importer-year and pair fixed effects, clustered errors, and a clean regression table."],
+["Event study","Write code for the event-study specification with leads and lags, and a plot of coefficients with confidence intervals. Explain how to read pre-trends."],
+["Extensions","Write code for heterogeneity by sector and carbon intensity, plus the synthetic DiD or synthetic control check."],
+["Robustness code","Write code for the robustness checks listed in my plan, outputting one combined table."],
+["Code audit","Audit this code for merge errors, data leakage, wrong clustering, wrong fixed effects and zero-trade handling: [paste code]. List problems by severity."],
+["Debug (repeat as needed)","Here is my error or odd output: [paste]. Diagnose the cause, give the fix, and explain how to confirm it worked. Stay in this chat for debugging."],
+["Log update",LOGP]]},
+{t:"Chat 7: Results and discussion", w:"new", a:"Paste: log, hypotheses, and your actual regression output. Never ask for results without output.", p:[
+["Results write-up","Here is my output: [paste tables]. Write the results section: descriptives, baseline, identification checks, heterogeneity, robustness. State only what the numbers show, with magnitudes and significance."],
+["Mechanisms","Explain through which channels these results can arise (cost pass-through, buyer switching, market diversion, small firm exit, decarbonisation investment). For each, say what evidence in my results supports or fails to support it, and what extra test would."],
+["Stakeholder channels","Discuss how government policy, financial institutions, industry associations and EU buyers shape the results. Distinguish evidence from speculation."],
+["Plain-language questions","Convert my findings into 5 questions and answers a top-level policymaker with no econometrics background can understand."],
+["Practical relevance","Write a section on real-world relevance and implications for exporters, government and finance. Tie each point to a specific result."],
+["Log update",LOGP]]},
+{t:"Chat 8: Conclusion, policy, limits", w:"new", a:"Paste: log, results summary, mechanisms section.", p:[
+["Conclusion","Write the conclusion: answer each hypothesis in one line, then summarise the contribution against the gap."],
+["Policy implications","Draft policy implications tied only to my findings: domestic carbon pricing, India-EU negotiation, green finance for MSME exporters, monitoring capacity. Give each as a concrete action with the result that supports it."],
+["Limitations and future research","List limitations honestly (post period, proxies, scope) and 5 specific future research directions, including firm-level data and other CBAM-like measures."],
+["Log update",LOGP]]},
+{t:"Chat 9: Front matter and assembly", w:"new", a:"Paste: log, final results summary, conclusion. Do this last, so it matches your real findings.", p:[
+["Introduction and background","Write the Introduction and Background (about 800 words): CBAM context, India's exposure, the question, the gap, contribution, and structure of the paper."],
+["Problem and motivation","Write Identification of Research Problems and Research Motivation and Significance sections. Keep them distinct from the introduction."],
+["Title, keywords, JEL","Give 10 title options, 6 keywords, and the best 4 to 6 JEL codes with the reason for each. I will check the official JEL list."],
+["Highlights","Write 4 research highlights, each under 85 characters, matching my actual results."],
+["Abstract","Write a 200-word structured abstract: motivation, method, data, findings, implications. Use only claims supported by my results."],
+["Log update",LOGP]]},
+{t:"Chat 10: Review and submission", w:"new", a:"Paste: the complete draft.", p:[
+["Hostile referee","Act as a referee at Energy Policy or The World Economy. List 10 serious objections on identification, data, novelty, interpretation and policy claims. Rank them by risk of rejection."],
+["Consistency check","Check the draft for contradictions between hypotheses, methods, results, discussion and conclusion. List every mismatch with the section and a fix."],
+["Reference audit","List every in-text citation and check it appears in the reference list, in one style. Flag any entry missing a DOI or year, and any you cannot confirm. I will verify each one manually."],
+["Journal fit","Suggest 5 target journals with scope fit, typical methods, and risk. Tell me what to check in each journal's author guidelines, including AI-use disclosure."],
+["AI disclosure draft","Draft a short AI-use disclosure statement describing how I used an AI assistant (drafting, code help, critique) and that I verified all sources, data and results."]]}
+];
+
+var KEY="cbam_prompts_v1", S={};
+try{S=JSON.parse(localStorage.getItem(KEY)||"{}")}catch(e){S={}}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
+function el(t,c,h){var e=document.createElement(t);if(c)e.className=c;if(h!=null)e.innerHTML=h;return e}
+function esc(s){return s.replace(/&/g,"&amp;").replace(/</g,"&lt;")}
+var total=0,boxes=[];
+var app=document.getElementById("app");
+G.forEach(function(g,gi){
+  var s=el("section");
+  s.appendChild(el("h2",0,esc(g.t)));
+  var m=el("div","meta",'<b class="'+(g.w==="new"?"new":"same")+'">'+(g.w==="new"?"Start a new chat":"Same chat")+'</b> '+esc(g.a));
+  s.appendChild(m);
+  g.p.forEach(function(p,pi){
+    var id="p"+gi+"_"+pi;total++;
+    var c=el("div","p");
+    var top=el("div","top");
+    var cb=el("input");cb.type="checkbox";cb.id=id;cb.checked=!!S[id];
+    var lb=el("label",0,esc(p[0]));lb.htmlFor=id;
+    var bt=el("button","copy","Copy prompt");
+    top.appendChild(cb);top.appendChild(lb);top.appendChild(bt);
+    var pre=el("pre",0,esc(p[1]));
+    c.appendChild(top);c.appendChild(pre);
+    if(cb.checked)c.classList.add("checked");
+    cb.addEventListener("change",function(){S[id]=cb.checked;c.classList.toggle("checked",cb.checked);save();upd()});
+    bt.addEventListener("click",function(){copy(p[1],bt)});
+    boxes.push({cb:cb,c:c,id:id});
+    s.appendChild(c);
+  });
+  app.appendChild(s);
+});
+function copy(txt,bt){
+  function ok(){bt.textContent="Copied";bt.classList.add("done");setTimeout(function(){bt.textContent="Copy prompt";bt.classList.remove("done")},1400)}
+  function fb(){var t=document.createElement("textarea");t.value=txt;document.body.appendChild(t);t.select();try{document.execCommand("copy");ok()}catch(e){bt.textContent="Select and copy manually"}document.body.removeChild(t)}
+  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(ok,fb)}else fb();
+}
+function upd(){
+  var n=boxes.filter(function(b){return b.cb.checked}).length;
+  document.getElementById("count").textContent=n+" of "+total+" done";
+  document.getElementById("fill").style.width=(total?n/total*100:0)+"%";
+}
+document.getElementById("reset").addEventListener("click",function(){
+  if(!confirm("Clear all ticks?"))return;
+  S={};save();boxes.forEach(function(b){b.cb.checked=false;b.c.classList.remove("checked")});upd();
+});
+upd();
+</script>
+</body>
+</html>

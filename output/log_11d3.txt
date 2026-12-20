@@ -1,0 +1,6 @@
+rows 1061337 clusters 5097
+Traceback (most recent call last):
+  File "/home/ubuntu/projects/econ-research/code/11c_wildboot_manual.py", line 60, in <module>
+    yb = ur * w  # restricted residuals under imposed null
+         ^^
+NameError: name 'ur' is not defined. Did you mean: 'yr'?

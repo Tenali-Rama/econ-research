@@ -1,0 +1,358 @@
+### job E01_event_ref2020
+sample rows 3154863 tercile cuts 4.269999980926514 6.489999771118164
+/home/ubuntu/projects/econ-research/code/10_partA_eventstudies.py:99: UserWarning: 206026 observations removed because of separation.
+  m = pf.fepois(fml.replace('^', ':'), data=panel if data is None else data, vcov={'CRV1': 'hs6'})
+================================================================================
+E01_event_ref2020 ref 2020; 2021 reported
+                   Estimate  Std. Error   t value  Pr(>|t|)      2.5%     97.5%
+Coefficient                                                                    
+year::2013:cov_eu -0.093065    0.208438 -0.446486  0.655246 -0.501595  0.315466
+year::2014:cov_eu -0.049569    0.206264 -0.240319  0.810083 -0.453840  0.354702
+year::2015:cov_eu  0.150530    0.179306  0.839516  0.401180 -0.200903  0.501964
+year::2016:cov_eu -0.083723    0.210989 -0.396813  0.691505 -0.497255  0.329808
+year::2017:cov_eu -0.183942    0.246719 -0.745553  0.455937 -0.667502  0.299618
+year::2018:cov_eu  0.036726    0.241979  0.151774  0.879366 -0.437543  0.510995
+year::2019:cov_eu  0.044502    0.260203  0.171029  0.864201 -0.465486  0.554490
+year::2021:cov_eu -0.160875    0.289335 -0.556018  0.578199 -0.727961  0.406211
+year::2022:cov_eu  0.447076    0.227838  1.962257  0.049733  0.000523  0.893630
+year::2023:cov_eu  0.383949    0.302688  1.268463  0.204633 -0.209309  0.977206
+year::2024:cov_eu  0.513475    0.286062  1.794982  0.072657 -0.047195  1.074146
+### job E02_event_drop2021
+sample rows 3154863 tercile cuts 4.269999980926514 6.489999771118164
+/home/ubuntu/projects/econ-research/code/10_partA_eventstudies.py:99: UserWarning: 191467 observations removed because of separation.
+  m = pf.fepois(fml.replace('^', ':'), data=panel if data is None else data, vcov={'CRV1': 'hs6'})
+================================================================================
+E02_event_drop2021 2021 excluded from sample
+                   Estimate  Std. Error   t value  Pr(>|t|)      2.5%     97.5%
+Coefficient                                                                    
+year::2013:cov_eu -0.093065    0.208438 -0.446486  0.655246 -0.501595  0.315466
+year::2014:cov_eu -0.049569    0.206264 -0.240319  0.810083 -0.453840  0.354702
+year::2015:cov_eu  0.150530    0.179306  0.839516  0.401180 -0.200903  0.501964
+year::2016:cov_eu -0.083723    0.210989 -0.396813  0.691505 -0.497255  0.329808
+year::2017:cov_eu -0.183942    0.246719 -0.745553  0.455937 -0.667502  0.299618
+year::2018:cov_eu  0.036726    0.241979  0.151774  0.879366 -0.437543  0.510995
+year::2019:cov_eu  0.044502    0.260203  0.171029  0.864201 -0.465486  0.554490
+year::2022:cov_eu  0.447076    0.227838  1.962257  0.049733  0.000522  0.893630
+year::2023:cov_eu  0.383949    0.302688  1.268463  0.204633 -0.209309  0.977206
+year::2024:cov_eu  0.513475    0.286062  1.794982  0.072657 -0.047195  1.074146
+### job E04_2021_partly_treated
+sample rows 3154863 tercile cuts 4.269999980926514 6.489999771118164
+/home/ubuntu/projects/econ-research/code/10_partA_eventstudies.py:79: UserWarning: 206026 observations removed because of separation.
+  m = pf.fepois('v_th_usd ~ did_half + cov_eu | hs6^year + iso3^year'.replace('^', ':'),
+             Estimate  Std. Error   t value  Pr(>|t|)      2.5%     97.5%
+Coefficient                                                              
+did_half     0.478295    0.194961  2.453287  0.014156  0.096179  0.860411
+cov_eu      -0.082088    0.219210 -0.374473  0.708053 -0.511733  0.347556
+### job E05_2021_fully_treated
+sample rows 3154863 tercile cuts 4.269999980926514 6.489999771118164
+/home/ubuntu/projects/econ-research/code/10_partA_eventstudies.py:99: UserWarning: 206026 observations removed because of separation.
+  m = pf.fepois(fml.replace('^', ':'), data=panel if data is None else data, vcov={'CRV1': 'hs6'})
+================================================================================
+E05_2021_fully_treated post = 2021+ (2021 pooled with post)
+             Estimate  Std. Error   t value  Pr(>|t|)      2.5%     97.5%
+Coefficient                                                              
+did21        0.349022    0.171031  2.040693  0.041281  0.013807  0.684238
+cov_eu      -0.050583    0.213413 -0.237021  0.812641 -0.468864  0.367698
+### job E06_decomp_EUonly
+sample rows 3154863 tercile cuts 4.269999980926514 6.489999771118164
+/home/ubuntu/projects/econ-research/code/10_partA_eventstudies.py:99: UserWarning: 157194 observations removed because of separation.
+  m = pf.fepois(fml.replace('^', ':'), data=panel if data is None else data, vcov={'CRV1': 'hs6'})
+Traceback (most recent call last):
+  File "/home/ubuntu/projects/econ-research/code/10_partA_eventstudies.py", line 99, in <module>
+    m = pf.fepois(fml.replace('^', ':'), data=panel if data is None else data, vcov={'CRV1': 'hs6'})
+  File "/home/ubuntu/projects/econ-research/venv/lib/python3.14/site-packages/pyfixest/estimation/api/fepois.py", line 257, in fepois
+    return feglm(
+        fml=fml,
+    ...<22 lines>...
+        accelerate=accelerate,
+    )
+  File "/home/ubuntu/projects/econ-research/venv/lib/python3.14/site-packages/pyfixest/estimation/api/feglm.py", line 379, in feglm
+    return run_estimation(config, plan, apply_retention=True)
+  File "/home/ubuntu/projects/econ-research/venv/lib/python3.14/site-packages/pyfixest/estimation/runner.py", line 98, in run_estimation
+    FIT = fit_one(
+        spec,
+    ...<2 lines>...
+        vcov=config.vcov,
+    )
+  File "/home/ubuntu/projects/econ-research/venv/lib/python3.14/site-packages/pyfixest/estimation/plan_.py", line 291, in fit_one
+    FIT.get_fit()
+    ~~~~~~~~~~~^^
+  File "/home/ubuntu/projects/econ-research/venv/lib/python3.14/site-packages/pyfixest/estimation/models/feglm_.py", line 199, in get_fit
+    fit = fit_glm_irls(
+        X=design,
+    ...<11 lines>...
+        fixef_tol=self.options.fixef_tol,
+    )
+  File "/home/ubuntu/projects/econ-research/venv/lib/python3.14/site-packages/pyfixest/estimation/internals/fit_glm_.py", line 237, in fit_glm_irls
+    X_tilde, collinearity = drop_multicollinear_variables(
+                            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        X_tilde, coefnames, collin_tol
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/ubuntu/projects/econ-research/venv/lib/python3.14/site-packages/pyfixest/estimation/internals/collinearity.py", line 48, in drop_multicollinear_variables
+    raise ValueError(
+    ...<3 lines>...
+    )
+ValueError: 
+            All variables are collinear. Maybe your model specification introduces multicollinearity? If not, please reach out to the package authors!.
+            
+### job E06_decomp_EUonly FAILED
+### job E07_decomp_nonEUonly
+sample rows 3154863 tercile cuts 4.269999980926514 6.489999771118164
+/home/ubuntu/projects/econ-research/code/10_partA_eventstudies.py:99: UserWarning: 72914 observations removed because of separation.
+  m = pf.fepois(fml.replace('^', ':'), data=panel if data is None else data, vcov={'CRV1': 'hs6'})
+Traceback (most recent call last):
+  File "/home/ubuntu/projects/econ-research/code/10_partA_eventstudies.py", line 99, in <module>
+    m = pf.fepois(fml.replace('^', ':'), data=panel if data is None else data, vcov={'CRV1': 'hs6'})
+  File "/home/ubuntu/projects/econ-research/venv/lib/python3.14/site-packages/pyfixest/estimation/api/fepois.py", line 257, in fepois
+    return feglm(
+        fml=fml,
+    ...<22 lines>...
+        accelerate=accelerate,
+    )
+  File "/home/ubuntu/projects/econ-research/venv/lib/python3.14/site-packages/pyfixest/estimation/api/feglm.py", line 379, in feglm
+    return run_estimation(config, plan, apply_retention=True)
+  File "/home/ubuntu/projects/econ-research/venv/lib/python3.14/site-packages/pyfixest/estimation/runner.py", line 98, in run_estimation
+    FIT = fit_one(
+        spec,
+    ...<2 lines>...
+        vcov=config.vcov,
+    )
+  File "/home/ubuntu/projects/econ-research/venv/lib/python3.14/site-packages/pyfixest/estimation/plan_.py", line 291, in fit_one
+    FIT.get_fit()
+    ~~~~~~~~~~~^^
+  File "/home/ubuntu/projects/econ-research/venv/lib/python3.14/site-packages/pyfixest/estimation/models/feglm_.py", line 199, in get_fit
+    fit = fit_glm_irls(
+        X=design,
+    ...<11 lines>...
+        fixef_tol=self.options.fixef_tol,
+    )
+  File "/home/ubuntu/projects/econ-research/venv/lib/python3.14/site-packages/pyfixest/estimation/internals/fit_glm_.py", line 237, in fit_glm_irls
+    X_tilde, collinearity = drop_multicollinear_variables(
+                            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        X_tilde, coefnames, collin_tol
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/ubuntu/projects/econ-research/venv/lib/python3.14/site-packages/pyfixest/estimation/internals/collinearity.py", line 48, in drop_multicollinear_variables
+    raise ValueError(
+    ...<3 lines>...
+    )
+ValueError: 
+            All variables are collinear. Maybe your model specification introduces multicollinearity? If not, please reach out to the package authors!.
+            
+### job E07_decomp_nonEUonly FAILED
+### job E08_decomp_EUonly_ref2020
+sample rows 3154863 tercile cuts 4.269999980926514 6.489999771118164
+/home/ubuntu/projects/econ-research/code/10_partA_eventstudies.py:99: UserWarning: 157194 observations removed because of separation.
+  m = pf.fepois(fml.replace('^', ':'), data=panel if data is None else data, vcov={'CRV1': 'hs6'})
+Traceback (most recent call last):
+  File "/home/ubuntu/projects/econ-research/code/10_partA_eventstudies.py", line 99, in <module>
+    m = pf.fepois(fml.replace('^', ':'), data=panel if data is None else data, vcov={'CRV1': 'hs6'})
+  File "/home/ubuntu/projects/econ-research/venv/lib/python3.14/site-packages/pyfixest/estimation/api/fepois.py", line 257, in fepois
+    return feglm(
+        fml=fml,
+    ...<22 lines>...
+        accelerate=accelerate,
+    )
+  File "/home/ubuntu/projects/econ-research/venv/lib/python3.14/site-packages/pyfixest/estimation/api/feglm.py", line 379, in feglm
+    return run_estimation(config, plan, apply_retention=True)
+  File "/home/ubuntu/projects/econ-research/venv/lib/python3.14/site-packages/pyfixest/estimation/runner.py", line 98, in run_estimation
+    FIT = fit_one(
+        spec,
+    ...<2 lines>...
+        vcov=config.vcov,
+    )
+  File "/home/ubuntu/projects/econ-research/venv/lib/python3.14/site-packages/pyfixest/estimation/plan_.py", line 291, in fit_one
+    FIT.get_fit()
+    ~~~~~~~~~~~^^
+  File "/home/ubuntu/projects/econ-research/venv/lib/python3.14/site-packages/pyfixest/estimation/models/feglm_.py", line 199, in get_fit
+    fit = fit_glm_irls(
+        X=design,
+    ...<11 lines>...
+        fixef_tol=self.options.fixef_tol,
+    )
+  File "/home/ubuntu/projects/econ-research/venv/lib/python3.14/site-packages/pyfixest/estimation/internals/fit_glm_.py", line 237, in fit_glm_irls
+    X_tilde, collinearity = drop_multicollinear_variables(
+                            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        X_tilde, coefnames, collin_tol
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/ubuntu/projects/econ-research/venv/lib/python3.14/site-packages/pyfixest/estimation/internals/collinearity.py", line 48, in drop_multicollinear_variables
+    raise ValueError(
+    ...<3 lines>...
+    )
+ValueError: 
+            All variables are collinear. Maybe your model specification introduces multicollinearity? If not, please reach out to the package authors!.
+            
+### job E08_decomp_EUonly_ref2020 FAILED
+### job E09_decomp_nonEUonly_ref2020
+sample rows 3154863 tercile cuts 4.269999980926514 6.489999771118164
+/home/ubuntu/projects/econ-research/code/10_partA_eventstudies.py:99: UserWarning: 72914 observations removed because of separation.
+  m = pf.fepois(fml.replace('^', ':'), data=panel if data is None else data, vcov={'CRV1': 'hs6'})
+Traceback (most recent call last):
+  File "/home/ubuntu/projects/econ-research/code/10_partA_eventstudies.py", line 99, in <module>
+    m = pf.fepois(fml.replace('^', ':'), data=panel if data is None else data, vcov={'CRV1': 'hs6'})
+  File "/home/ubuntu/projects/econ-research/venv/lib/python3.14/site-packages/pyfixest/estimation/api/fepois.py", line 257, in fepois
+    return feglm(
+        fml=fml,
+    ...<22 lines>...
+        accelerate=accelerate,
+    )
+  File "/home/ubuntu/projects/econ-research/venv/lib/python3.14/site-packages/pyfixest/estimation/api/feglm.py", line 379, in feglm
+    return run_estimation(config, plan, apply_retention=True)
+  File "/home/ubuntu/projects/econ-research/venv/lib/python3.14/site-packages/pyfixest/estimation/runner.py", line 98, in run_estimation
+    FIT = fit_one(
+        spec,
+    ...<2 lines>...
+        vcov=config.vcov,
+    )
+  File "/home/ubuntu/projects/econ-research/venv/lib/python3.14/site-packages/pyfixest/estimation/plan_.py", line 291, in fit_one
+    FIT.get_fit()
+    ~~~~~~~~~~~^^
+  File "/home/ubuntu/projects/econ-research/venv/lib/python3.14/site-packages/pyfixest/estimation/models/feglm_.py", line 199, in get_fit
+    fit = fit_glm_irls(
+        X=design,
+    ...<11 lines>...
+        fixef_tol=self.options.fixef_tol,
+    )
+  File "/home/ubuntu/projects/econ-research/venv/lib/python3.14/site-packages/pyfixest/estimation/internals/fit_glm_.py", line 237, in fit_glm_irls
+    X_tilde, collinearity = drop_multicollinear_variables(
+                            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        X_tilde, coefnames, collin_tol
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/ubuntu/projects/econ-research/venv/lib/python3.14/site-packages/pyfixest/estimation/internals/collinearity.py", line 48, in drop_multicollinear_variables
+    raise ValueError(
+    ...<3 lines>...
+    )
+ValueError: 
+            All variables are collinear. Maybe your model specification introduces multicollinearity? If not, please reach out to the package authors!.
+            
+### job E09_decomp_nonEUonly_ref2020 FAILED
+### job E10_event_terciles
+sample rows 3154863 tercile cuts 4.269999980926514 6.489999771118164
+/home/ubuntu/projects/econ-research/code/10_partA_eventstudies.py:99: UserWarning: 206026 observations removed because of separation.
+  m = pf.fepois(fml.replace('^', ':'), data=panel if data is None else data, vcov={'CRV1': 'hs6'})
+code/10_run_all.sh: line 4: 160649 Killed                     ./venv/bin/python code/10_partA_eventstudies.py "$j"
+### job E10_event_terciles FAILED
+### job E11_event_gradient
+sample rows 3154863 tercile cuts 4.269999980926514 6.489999771118164
+/home/ubuntu/projects/econ-research/code/10_partA_eventstudies.py:99: UserWarning: 206026 observations removed because of separation.
+  m = pf.fepois(fml.replace('^', ':'), data=panel if data is None else data, vcov={'CRV1': 'hs6'})
+================================================================================
+E11_event_gradient continuous gradient event study
+                     Estimate  Std. Error  ...      2.5%     97.5%
+Coefficient                                ...                    
+year::2013:cov_eu   -2.057156    0.529677  ... -3.095304 -1.019009
+year::2014:cov_eu   -1.831456    0.493838  ... -2.799360 -0.863553
+year::2015:cov_eu   -1.286360    0.417285  ... -2.104224 -0.468497
+year::2016:cov_eu   -1.849924    0.408574  ... -2.650715 -1.049134
+year::2017:cov_eu   -2.344532    0.445407  ... -3.217513 -1.471551
+year::2018:cov_eu   -2.354921    0.450461  ... -3.237808 -1.472033
+year::2019:cov_eu   -2.311833    0.442603  ... -3.179319 -1.444347
+year::2021:cov_eu   -2.044456    0.543200  ... -3.109108 -0.979805
+year::2022:cov_eu   -0.333374    0.511707  ... -1.336302  0.669554
+year::2023:cov_eu   -1.065223    0.520999  ... -2.086362 -0.044084
+year::2024:cov_eu   -0.937049    0.544109  ... -2.003484  0.129386
+year::2013:cov_eu_c  0.397812    0.092771  ...  0.215984  0.579640
+year::2014:cov_eu_c  0.363153    0.086058  ...  0.194483  0.531824
+year::2015:cov_eu_c  0.290234    0.078871  ...  0.135649  0.444819
+year::2016:cov_eu_c  0.374678    0.072199  ...  0.233170  0.516186
+year::2017:cov_eu_c  0.463400    0.075150  ...  0.316108  0.610691
+year::2018:cov_eu_c  0.505925    0.071863  ...  0.365077  0.646773
+year::2019:cov_eu_c  0.519842    0.070016  ...  0.382613  0.657070
+year::2021:cov_eu_c  0.424483    0.084148  ...  0.259556  0.589410
+year::2022:cov_eu_c  0.172797    0.090406  ... -0.004395  0.349989
+year::2023:cov_eu_c  0.335896    0.082894  ...  0.173427  0.498366
+year::2024:cov_eu_c  0.329118    0.088474  ...  0.155711  0.502524
+
+[22 rows x 6 columns]
+### job E12_gradient_sectorFE
+sample rows 3154863 tercile cuts 4.269999980926514 6.489999771118164
+/home/ubuntu/projects/econ-research/code/10_partA_eventstudies.py:99: UserWarning: 66220 observations removed because of separation.
+  m = pf.fepois(fml.replace('^', ':'), data=panel if data is None else data, vcov={'CRV1': 'hs6'})
+================================================================================
+E12_gradient_sectorFE gradient with HS2 x year FE
+             Estimate  Std. Error   t value  Pr(>|t|)      2.5%     97.5%
+Coefficient                                                              
+eu_post_c    0.043019    0.036166  1.189488  0.234248 -0.027865  0.113904
+cov_eu_c     0.068862    0.086973  0.791762  0.428500 -0.101603  0.239327
+cov_post    -0.261086    0.361708 -0.721815  0.470408 -0.970021  0.447848
+cov_eu      -0.373041    0.498491 -0.748342  0.454254 -1.350065  0.603982
+### job E_grad_drop_steel
+sample rows 3154863 tercile cuts 4.269999980926514 6.489999771118164
+/home/ubuntu/projects/econ-research/code/10_partA_eventstudies.py:99: UserWarning: 66220 observations removed because of separation.
+  m = pf.fepois(fml.replace('^', ':'), data=panel if data is None else data, vcov={'CRV1': 'hs6'})
+================================================================================
+E_grad_drop_steel gradient, drop sector steel
+             Estimate  Std. Error   t value  Pr(>|t|)      2.5%     97.5%
+Coefficient                                                              
+eu_post_c    0.043019    0.036166  1.189488  0.234248 -0.027865  0.113904
+cov_eu_c     0.068862    0.086973  0.791762  0.428500 -0.101603  0.239327
+cov_post    -0.261086    0.361708 -0.721815  0.470408 -0.970021  0.447848
+cov_eu      -0.373041    0.498491 -0.748342  0.454254 -1.350065  0.603982
+### job E_grad_drop_aluminium
+sample rows 3154863 tercile cuts 4.269999980926514 6.489999771118164
+/home/ubuntu/projects/econ-research/code/10_partA_eventstudies.py:99: UserWarning: 66220 observations removed because of separation.
+  m = pf.fepois(fml.replace('^', ':'), data=panel if data is None else data, vcov={'CRV1': 'hs6'})
+================================================================================
+E_grad_drop_aluminium gradient, drop sector aluminium
+             Estimate  Std. Error   t value  Pr(>|t|)      2.5%     97.5%
+Coefficient                                                              
+eu_post_c    0.043019    0.036166  1.189488  0.234248 -0.027865  0.113904
+cov_eu_c     0.068862    0.086973  0.791762  0.428500 -0.101603  0.239327
+cov_post    -0.261086    0.361708 -0.721815  0.470408 -0.970021  0.447848
+cov_eu      -0.373041    0.498491 -0.748342  0.454254 -1.350065  0.603982
+### job E_grad_drop_fertilisers
+sample rows 3154863 tercile cuts 4.269999980926514 6.489999771118164
+/home/ubuntu/projects/econ-research/code/10_partA_eventstudies.py:99: UserWarning: 66220 observations removed because of separation.
+  m = pf.fepois(fml.replace('^', ':'), data=panel if data is None else data, vcov={'CRV1': 'hs6'})
+================================================================================
+E_grad_drop_fertilisers gradient, drop sector fertilisers
+             Estimate  Std. Error   t value  Pr(>|t|)      2.5%     97.5%
+Coefficient                                                              
+eu_post_c    0.043019    0.036166  1.189488  0.234248 -0.027865  0.113904
+cov_eu_c     0.068862    0.086973  0.791762  0.428500 -0.101603  0.239327
+cov_post    -0.261086    0.361708 -0.721815  0.470408 -0.970021  0.447848
+cov_eu      -0.373041    0.498491 -0.748342  0.454254 -1.350065  0.603982
+### job E_grad_drop_cement
+sample rows 3154863 tercile cuts 4.269999980926514 6.489999771118164
+/home/ubuntu/projects/econ-research/code/10_partA_eventstudies.py:99: UserWarning: 66220 observations removed because of separation.
+  m = pf.fepois(fml.replace('^', ':'), data=panel if data is None else data, vcov={'CRV1': 'hs6'})
+================================================================================
+E_grad_drop_cement gradient, drop sector cement
+             Estimate  Std. Error   t value  Pr(>|t|)      2.5%     97.5%
+Coefficient                                                              
+eu_post_c    0.043019    0.036166  1.189488  0.234248 -0.027865  0.113904
+cov_eu_c     0.068862    0.086973  0.791762  0.428500 -0.101603  0.239327
+cov_post    -0.261086    0.361708 -0.721815  0.470408 -0.970021  0.447848
+cov_eu      -0.373041    0.498491 -0.748342  0.454254 -1.350065  0.603982
+### job E_grad_drop_hydrogen_other
+sample rows 3154863 tercile cuts 4.269999980926514 6.489999771118164
+/home/ubuntu/projects/econ-research/code/10_partA_eventstudies.py:99: UserWarning: 66220 observations removed because of separation.
+  m = pf.fepois(fml.replace('^', ':'), data=panel if data is None else data, vcov={'CRV1': 'hs6'})
+================================================================================
+E_grad_drop_hydrogen_other gradient, drop sector hydrogen_other
+             Estimate  Std. Error   t value  Pr(>|t|)      2.5%     97.5%
+Coefficient                                                              
+eu_post_c    0.043019    0.036166  1.189488  0.234248 -0.027865  0.113904
+cov_eu_c     0.068862    0.086973  0.791762  0.428500 -0.101603  0.239327
+cov_post    -0.261086    0.361708 -0.721815  0.470408 -0.970021  0.447848
+cov_eu      -0.373041    0.498491 -0.748342  0.454254 -1.350065  0.603982
+### job E_grad_drop_electricity
+sample rows 3154863 tercile cuts 4.269999980926514 6.489999771118164
+/home/ubuntu/projects/econ-research/code/10_partA_eventstudies.py:99: UserWarning: 66220 observations removed because of separation.
+  m = pf.fepois(fml.replace('^', ':'), data=panel if data is None else data, vcov={'CRV1': 'hs6'})
+================================================================================
+E_grad_drop_electricity gradient, drop sector electricity
+             Estimate  Std. Error   t value  Pr(>|t|)      2.5%     97.5%
+Coefficient                                                              
+eu_post_c    0.043019    0.036166  1.189488  0.234248 -0.027865  0.113904
+cov_eu_c     0.068862    0.086973  0.791762  0.428500 -0.101603  0.239327
+cov_post    -0.261086    0.361708 -0.721815  0.470408 -0.970021  0.447848
+cov_eu      -0.373041    0.498491 -0.748342  0.454254 -1.350065  0.603982
+ALL_DONE

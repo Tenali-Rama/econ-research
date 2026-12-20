@@ -1,0 +1,98 @@
+rows 13215203
+Traceback (most recent call last):
+  File "/home/ubuntu/projects/econ-research/venv/lib/python3.14/site-packages/pyfixest/estimation/formula/transforms/fixed_effects_encoding.py", line 180, in encode_fixed_effect
+    encoding, codes = FixedEffectEncoding.fit(term=term, values=values)
+                      ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/projects/econ-research/venv/lib/python3.14/site-packages/pyfixest/estimation/formula/transforms/fixed_effects_encoding.py", line 66, in fit
+    valid = np.all(np.column_stack(per_factor) >= 0, axis=1)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+numpy._core._exceptions._ArrayMemoryError: Unable to allocate 25.2 MiB for an array with shape (13215203, 2) and data type bool
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/ubuntu/projects/econ-research/code/11b_full_sample.py", line 15, in <module>
+    m = pf.fepois('v_th_usd ~ did22 + cov_eu | hs6^year + iso3^year'.replace('^', ':'),
+                  data=panel, vcov={'CRV1': 'hs6'})
+  File "/home/ubuntu/projects/econ-research/venv/lib/python3.14/site-packages/pyfixest/estimation/api/fepois.py", line 257, in fepois
+    return feglm(
+        fml=fml,
+    ...<22 lines>...
+        accelerate=accelerate,
+    )
+  File "/home/ubuntu/projects/econ-research/venv/lib/python3.14/site-packages/pyfixest/estimation/api/feglm.py", line 379, in feglm
+    return run_estimation(config, plan, apply_retention=True)
+  File "/home/ubuntu/projects/econ-research/venv/lib/python3.14/site-packages/pyfixest/estimation/runner.py", line 98, in run_estimation
+    FIT = fit_one(
+        spec,
+    ...<2 lines>...
+        vcov=config.vcov,
+    )
+  File "/home/ubuntu/projects/econ-research/venv/lib/python3.14/site-packages/pyfixest/estimation/plan_.py", line 286, in fit_one
+    FIT.prepare_model_matrix()
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/ubuntu/projects/econ-research/venv/lib/python3.14/site-packages/pyfixest/estimation/models/feglm_.py", line 123, in prepare_model_matrix
+    model_matrix = super().prepare_model_matrix()
+  File "/home/ubuntu/projects/econ-research/venv/lib/python3.14/site-packages/pyfixest/estimation/models/feols_.py", line 377, in prepare_model_matrix
+    model_matrix = create_model_matrix(
+        formula=self.model.parsed_formula,
+    ...<5 lines>...
+        context=self.options.context,
+    )
+  File "/home/ubuntu/projects/econ-research/venv/lib/python3.14/site-packages/pyfixest/estimation/formula/model_matrix.py", line 660, in create_model_matrix
+    model_matrix = formula_formulaic.get_model_matrix(
+        data=data,
+    ...<3 lines>...
+        context=evaluation_context,
+    )
+  File "/home/ubuntu/projects/econ-research/venv/lib/python3.14/site-packages/formulaic/formula.py", line 733, in get_model_matrix
+    return ModelSpec.from_spec(self, **spec_overrides).get_model_matrix(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        data, context=context, drop_rows=drop_rows
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/ubuntu/projects/econ-research/venv/lib/python3.14/site-packages/formulaic/model_spec.py", line 741, in get_model_matrix
+    ).get_model_matrix(self)
+      ~~~~~~~~~~~~~~~~^^^^^^
+  File "/home/ubuntu/projects/econ-research/venv/lib/python3.14/site-packages/formulaic/materializers/base.py", line 209, in get_model_matrix
+    self._evaluate_factor(factor, factor_evaluation_model_spec, drop_rows_set)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ubuntu/projects/econ-research/venv/lib/python3.14/site-packages/formulaic/materializers/base.py", line 561, in _evaluate_factor
+    value, variables = self._evaluate(
+                       ~~~~~~~~~~~~~~^
+        factor.expr, factor.metadata, spec
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/ubuntu/projects/econ-research/venv/lib/python3.14/site-packages/formulaic/materializers/base.py", line 638, in _evaluate
+    stateful_eval(
+    ~~~~~~~~~~~~~^
+        expr,
+        ^^^^^
+    ...<4 lines>...
+        variables=variables,
+        ^^^^^^^^^^^^^^^^^^^^
+    ),
+    ^
+  File "/home/ubuntu/projects/econ-research/venv/lib/python3.14/site-packages/formulaic/utils/stateful_transforms.py", line 212, in stateful_eval
+    return eval(
+        compiled,
+    ...<9 lines>...
+        ),
+    )  # nosec
+  File "", line 1, in <module>
+  File "/home/ubuntu/projects/econ-research/venv/lib/python3.14/site-packages/formulaic/utils/stateful_transforms.py", line 95, in wrapper
+    return func(
+        data,
+    ...<3 lines>...
+        **kwargs,
+    )
+  File "/usr/lib/python3.14/functools.py", line 982, in wrapper
+    return dispatch(args[0].__class__)(*args, **kw)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "/home/ubuntu/projects/econ-research/venv/lib/python3.14/site-packages/pyfixest/estimation/formula/transforms/fixed_effects_encoding.py", line 209, in encode_fixed_effect
+    raise FixedEffectEvaluationError(
+        f"Unable to encode fixed effect `{term}`. [{type(exc).__name__}: {exc}]"
+    ) from exc
+pyfixest.errors.FixedEffectEvaluationError: Unable to encode fixed effect `iso3:year`. [MemoryError: Unable to allocate 25.2 MiB for an array with shape (13215203, 2) and data type bool]

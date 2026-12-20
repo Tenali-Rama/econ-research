@@ -1,0 +1,38 @@
+/home/ubuntu/projects/econ-research/code/09_partA_confounds.py:71: UserWarning: 197576 observations removed because of separation.
+  m = pf.fepois(fml, data=d, vcov=vcov)
+estimation sample rows 3154863
+================================================================================
+R01_baseline_anchor SKIP (exists)
+================================================================================
+R_drop_steel SKIP (exists)
+================================================================================
+R_drop_aluminium SKIP (exists)
+================================================================================
+R_drop_fertilisers SKIP (exists)
+================================================================================
+R_drop_cement SKIP (exists)
+================================================================================
+R_drop_hydrogen_other sample drops sector hydrogen_other (['26', '28'])
+             Estimate  Std. Error   t value  Pr(>|t|)      2.5%     97.5%
+Coefficient                                                              
+did22        0.487401    0.190917  2.552939  0.010682  0.113209  0.861592
+cov_eu       0.027954    0.209330  0.133542  0.893764 -0.382325  0.438234
+/home/ubuntu/projects/econ-research/code/09_partA_confounds.py:71: UserWarning: 205926 observations removed because of separation.
+  m = pf.fepois(fml, data=d, vcov=vcov)
+================================================================================
+R_drop_electricity sample drops sector electricity (['2716'])
+             Estimate  Std. Error   t value  Pr(>|t|)      2.5%     97.5%
+Coefficient                                                              
+did22        0.587177    0.172202  3.409813  0.000650  0.249667  0.924686
+cov_eu      -0.043564    0.220886 -0.197222  0.843654 -0.476493  0.389365
+/home/ubuntu/projects/econ-research/code/09_partA_confounds.py:71: UserWarning: 206026 observations removed because of separation.
+  m = pf.fepois(fml, data=d, vcov=vcov)
+================================================================================
+R08_war_control adds eu x post22 x prewar RU/BY/UA EU-import share
+             Estimate  Std. Error   t value  Pr(>|t|)      2.5%     97.5%
+Coefficient                                                              
+did22        0.589616    0.206720  2.852251  0.004341  0.184453  0.994779
+cov_eu      -0.068468    0.219943 -0.311300  0.755572 -0.499548  0.362612
+war_eu_post -1.401382    1.443467 -0.970844  0.331626 -4.230524  1.427761
+/home/ubuntu/projects/econ-research/code/09_partA_confounds.py:133: UserWarning: 206026 observations removed because of separation.
+  m9 = pf.fepois('v_th_usd ~ i(year, cov_eu, ref=2020) + i(year, war_eu, ref=2020) | hs6^year + iso3^year'.replace('^',':'),

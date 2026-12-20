@@ -1,0 +1,43 @@
+/home/ubuntu/projects/econ-research/code/09_partA_confounds.py:64: UserWarning: 206026 observations removed because of separation.
+  m = pf.fepois(fml, data=d, vcov=vcov)
+estimation sample rows 3154863
+================================================================================
+R01_baseline_anchor = old T1
+             Estimate  Std. Error   t value  Pr(>|t|)      2.5%     97.5%
+Coefficient                                                              
+did22        0.514937    0.184560  2.790075  0.005270  0.153206  0.876669
+cov_eu      -0.068468    0.219943 -0.311300  0.755572 -0.499548  0.362612
+/home/ubuntu/projects/econ-research/code/09_partA_confounds.py:64: UserWarning: 194671 observations removed because of separation.
+  m = pf.fepois(fml, data=d, vcov=vcov)
+================================================================================
+R_drop_steel sample drops sector steel (['72', '73'])
+             Estimate  Std. Error   t value  Pr(>|t|)      2.5%     97.5%
+Coefficient                                                              
+did22        0.755950    0.579425  1.304655  0.192010 -0.379703  1.891603
+cov_eu      -1.266061    0.677736 -1.868073  0.061752 -2.594399  0.062278
+/home/ubuntu/projects/econ-research/code/09_partA_confounds.py:64: UserWarning: 205476 observations removed because of separation.
+  m = pf.fepois(fml, data=d, vcov=vcov)
+================================================================================
+R_drop_aluminium sample drops sector aluminium (['76'])
+             Estimate  Std. Error   t value  Pr(>|t|)      2.5%     97.5%
+Coefficient                                                              
+did22        0.525235    0.188529  2.785962  0.005337  0.155725  0.894745
+cov_eu      -0.093701    0.226615 -0.413482  0.679254 -0.537858  0.350456
+/home/ubuntu/projects/econ-research/code/09_partA_confounds.py:64: UserWarning: 203892 observations removed because of separation.
+  m = pf.fepois(fml, data=d, vcov=vcov)
+================================================================================
+R_drop_fertilisers sample drops sector fertilisers (['31'])
+             Estimate  Std. Error   t value  Pr(>|t|)      2.5%     97.5%
+Coefficient                                                              
+did22        0.510518    0.185002  2.759529  0.005788  0.147921  0.873115
+cov_eu      -0.056665    0.220981 -0.256426  0.797622 -0.489781  0.376450
+/home/ubuntu/projects/econ-research/code/09_partA_confounds.py:64: UserWarning: 202037 observations removed because of separation.
+  m = pf.fepois(fml, data=d, vcov=vcov)
+================================================================================
+R_drop_cement sample drops sector cement (['25'])
+             Estimate  Std. Error   t value  Pr(>|t|)      2.5%     97.5%
+Coefficient                                                              
+did22        0.487775    0.183217  2.662273  0.007761  0.128675  0.846874
+cov_eu      -0.046637    0.221845 -0.210223  0.833494 -0.481445  0.388171
+/home/ubuntu/projects/econ-research/code/09_partA_confounds.py:64: UserWarning: 197576 observations removed because of separation.
+  m = pf.fepois(fml, data=d, vcov=vcov)

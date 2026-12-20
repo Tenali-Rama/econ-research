@@ -1,0 +1,11 @@
+rows 1061337 clusters 5097
+boot 100 p so far 0.28
+boot 200 p so far 0.27
+boot 300 p so far 0.23666666666666666
+boot 400 p so far 0.2575
+boot 500 p so far 0.246
+boot 600 p so far 0.23666666666666666
+boot 700 p so far 0.23285714285714285
+boot 800 p so far 0.22625
+boot 900 p so far 0.22333333333333333
+WILD CLUSTER BOOTSTRAP (WCR11, Webb, null imposed): t_obs=2.5394, p=0.2230, B=999

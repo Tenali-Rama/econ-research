@@ -1,0 +1,21 @@
+rows 13215203 mem GB 0.87
+estimation sample rows 3154863
+/home/ubuntu/projects/econ-research/code/04_estimate.py:97: UserWarning: 209792 observations removed because of separation.
+  m8 = pf.fepois('v_th_usd ~ did_ann + cov_eu | hs6:year + iso3:year', data=sub, vcov={'CRV1': 'hs6'})
+================================================================================
+T1_baseline_ann SKIP (exists)
+================================================================================
+T2_baseline_rep SKIP (exists)
+================================================================================
+T3_quantity_ann SKIP (exists)
+================================================================================
+T4_continuous_ann SKIP (exists)
+================================================================================
+T6_placebo2018 SKIP (exists)
+================================================================================
+drop top products
+             Estimate  Std. Error   t value  Pr(>|t|)      2.5%     97.5%
+Coefficient                                                              
+did_ann      0.433139    0.171793  2.521290  0.011693  0.096432  0.769847
+cov_eu      -0.088264    0.222720 -0.396301  0.691883 -0.524787  0.348259
+DONE

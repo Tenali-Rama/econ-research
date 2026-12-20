@@ -1,0 +1,11 @@
+# Large raw data (exceeds GitHub limits)
+data/
+
+# LaTeX build artifacts
+paper/paper.aux
+paper/paper.log
+paper/paper.out
+
+# Python
+__pycache__/
+*.pyc
