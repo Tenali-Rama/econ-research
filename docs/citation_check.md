@@ -5,7 +5,15 @@ Date: 2026-12-20 (second pass). Method: Crossref REST API, DOI resolution (`doi.
 ## Still unverified (do not edit silently)
 
 1. **Böhringer et al. (2026), CESifo Working Paper number "12751"**: the paper itself is now **verified** (CESifo Working Papers, DOI 10.65864/txmg55siv6, authors Böhringer, Dube, Fischer, Rutherford, issued 2026-06-15; also World Bank Policy Research Working Paper 11500, DOI 10.1596/1813-9450-11500), but no source reachable from here confirms the specific number 12751. The reference in the paper was updated to cite the verified DOIs and drop the unconfirmed number.
-2. **Vaios Triantafyllou / World Bank blog on CBAM and India exporters**: could not identify. Searches of World Bank blogs (three queries), worldbank.org site search and OpenAlex (author search "Triantafyllou"; title search "carbon border adjustment India" 2024–2026) returned no such author or piece. **Listed for the human author** — if you have the link, send it and the literature review will be updated. No wording was changed on the basis of an unverifiable item.
+
+## Triantafyllou (2026) — verified and added (was previously listed as unverified)
+
+- **Source checked:** the job-market-paper PDF itself, fetched from `https://vaiostriantafyllou.github.io/docs/jmp_triantafyllou.pdf` (2026-12-20, PDF version 1.5).
+- **Exact title from the PDF's first page:** *Taxing carbon across borders: Trade, pass-through, and green technology adoption*.
+- **Author / affiliation / year:** Vaios Triantafyllou, Cornell University (vt224@cornell.edu); title page dated November 28, 2026, marked "Job Market Paper"; the paper notes it is "updated regularly".
+- **Findings taken from the document:** firm-to-firm customs records (Panjiva) merged with administrative and capital-investment data for Indian firms exporting to the EU; a taxonomy of green/transitional/vintage technologies classifying ~60,000 investment projects; exposed firms (treatment = 2021 covered share of EU exports, per ten percentage points) discontinue some EU export lines and enter other markets — the EU decline begins in the quarter after the December 2022 political agreement, averaging about −0.11 in quantity and −0.16 in value for product specialists over the post period, and 10pp of covered share lowers the probability a line ships to the EU by 1.9 p.p. against a 9.0% baseline; diversion offsets only about one fifth of the EU-bound contraction; border export prices stay flat; exposed firms expand green capital projects (+18%) and substitute grid electricity for on-site fossil generation; a GE model implies CBAM cuts global emissions in covered industries by 1.9% at USD 11 per tonne avoided. The World Bank blog summary ("diversion explains only about one fifth of the contraction") is consistent with the PDF.
+- **Status of the paper's "among the first" wording:** remains accurate — Triantafyllou's unit is the firm (firm-to-firm customs lines), not the product × destination margin; the gap statement now cites it explicitly.
+- **Added to:** literature review §6.3 (tex/md), evidence fact §4, gap statement §6.6, reconciliation paragraph in the results/discussion section, and the reference list, as a working paper (job market paper).
 
 ## Results of this pass
 

@@ -37,7 +37,7 @@
 
 \maketitle
 
-\noindent\textbf{Keywords:} Carbon Border Adjustment Mechanism; export competitiveness; carbon leakage; gravity model; difference-in-differences; anticipation effects; India; EU trade policy
+\noindent\textbf{Keywords:} Carbon Border Adjustment Mechanism; export competitiveness; carbon leakage; gravity model; difference-in-differences; null result; India; EU trade policy
 
 \medskip
 \noindent\textbf{JEL codes:} F13; F14; F18; Q56; Q58
@@ -74,7 +74,7 @@ The research problem is built from four verifiable facts:
 \item \textbf{Policy fact.} CBAM covers Indian steel, aluminium, fertiliser and cement exports to the EU (Annex I of Regulation 2023/956, verified against the official text), with a compliance-heavy transitional phase from October 2023 and financial obligations from January 2026.
 \item \textbf{Exposure fact.} The EU is a major destination for India's covered products; the cost wedge introduced by CBAM scales with embedded emissions, for which Indian producers rely on coal-heavy electricity (documented in the policy literature and the Commission's default values).
 \item \textbf{Timing fact.} The announcement (2021), legislative adoption (2023) and reporting phase (2023--2025) all precede the first payments. Behavioural responses, if any, should appear in this window; existing evidence (Vriz et al., 2026; Karuppiah, 2026) suggests they do.
-\item \textbf{Evidence fact.} To our knowledge, no existing study estimates the effect of CBAM on India's exports at the product $\times$ destination level across all covered sectors with a destination counterfactual (see Section~\ref{sec:lit}, in particular the gap statement in Section~\ref{sec:gap}). Existing work is either ex-ante simulation (Goldar et al., 2026) or restricted to single sectors or single destinations (Vriz et al., 2026 --- steel, firm level; Karuppiah, 2026 --- engineering goods, EU only).
+\item \textbf{Evidence fact.} To our knowledge, no existing study estimates the effect of CBAM on India's exports at the product $\times$ destination level across all covered sectors with a destination counterfactual (see Section~\ref{sec:lit}, in particular the gap statement in Section~\ref{sec:gap}). Existing work is either ex-ante simulation (Goldar et al., 2026), restricted to the firm margin (Triantafyllou, 2026 --- Indian exporters, firm level; Vriz et al., 2026 --- steel, firm level), or restricted to single destinations (Karuppiah, 2026 --- engineering goods, EU only).
 \end{enumerate}
 
 \noindent The resulting research problems: (P1) estimate the causal effect of CBAM coverage on India's covered exports to the EU after the announcement; (P2) test whether effects precede carbon payments (anticipation/compliance channel vs price channel); (P3) establish whether exports were diverted to non-EU destinations or lost outright; (P4) translate the estimates into policy-relevant magnitudes for Indian steel, aluminium and downstream products.
@@ -95,7 +95,7 @@ Most CBAM quantifications are simulations: CGE and partial-equilibrium models of
 
 \subsection{Ex-post evidence --- global}
 
-Ex-post work is young. A \emph{Nature Climate Change} analysis (Vriz, Cojoianu, Fischer \& Taschini, 2026) is the closest firm-level study: integrating firm-level export data with facility emissions for India's iron and steel exporters, it finds high-emission firms reduced export quantities and revenues to the EU during the reporting phase while low-emission firms held steady. This is complementary evidence at the firm margin; it leaves the product-market margin unmeasured.
+Ex-post work is young. A \emph{Nature Climate Change} analysis (Vriz, Cojoianu, Fischer \& Taschini, 2026) is the closest firm-level study: integrating firm-level export data with facility emissions for India's iron and steel exporters, it finds high-emission firms reduced export quantities and revenues to the EU during the reporting phase while low-emission firms held steady. In contemporaneous firm-level work, Triantafyllou (2026, job market paper, Cornell University) merges firm-to-firm customs records with administrative and capital-investment data for Indian firms exporting to the EU and finds that firms more exposed to CBAM discontinue some EU export lines and enter markets elsewhere after the policy's announcement --- with the decline beginning in the quarter after the December 2022 political agreement --- while diversion offsets only about one fifth of the contraction in EU-bound exports; the same firms expand investment in cleaner technologies and substitute grid electricity for on-site fossil generation, with border export prices remaining flat. This is complementary firm-level evidence on the technology-adoption and pass-through margins; it leaves the product $\times$ destination margin unmeasured.
 
 \subsection{Ex-post evidence --- India}
 
@@ -107,7 +107,7 @@ The paper's method inherits from the gravity literature: PPML's handling of zero
 
 \subsection{The gap}\label{sec:gap}
 
-Across Sections 4.1--4.5, we are not aware of a study providing a \textbf{product-level, destination-counterfactual, all-sector ex-post estimate of CBAM's effects on India's exports}, and none separates the anticipation margin (2022--2023) from the reporting margin (2024) while testing pre-trends. This paper aims to fill that gap.
+Across Sections 4.1--4.5, we are not aware of a study providing a \textbf{product-level, destination-counterfactual, all-sector ex-post estimate of CBAM's effects on India's exports}, and none separates the anticipation margin (2022--2023) from the reporting margin (2024) while testing pre-trends. Contemporaneous firm-level evidence exists (Triantafyllou, 2026; Vriz et al., 2026), but it does not measure the product $\times$ destination margin or its sensitivity to a destination counterfactual. This paper aims to fill that gap.
 
 \section{Theoretical Underpinning and Conceptual Framework}\label{sec:theory}
 
@@ -318,6 +318,8 @@ Post $=$ 2024 only & 0.456 & 0.189 & 0.016 \\
 
 \textbf{(c) Channels we can and cannot rule out.} Demand-side EU-wide shocks are absorbed by destination-year fixed effects; India-wide product trends by product-year fixed effects; pre-existing EU specialisation by the covered$\times$EU control. What we cannot yet observe is the definitive phase: certificate prices from January 2026 are outside the sample, and if they bite, the current null may give way to genuine decline. That is a statement about the sample, not the design. The main identification caveat is the control sample itself (Table~\ref{tab:sensitivity}).
 
+\textbf{(c') Firm-level contraction evidence and the product-level null.} Triantafyllou (2026) documents firm-level contraction: EU-exposed Indian firms discontinue some EU export lines after the announcement, and diversion offsets only about one fifth of it. Several features of our design could reconcile a firm-level contraction with our product-level null or positive point estimate, and we flag them rather than resolve them. First, aggregation: our unit is the HS6 product; if a contracting firm's EU sales are replaced by other exporters of the same product (composition within product), the product-level triple difference nets this out, while destination-year and product-year fixed effects absorb EU-wide import demand and India-wide product trends --- margins at which firm-level reallocation across exporters of the same product is invisible. Second, treatment: Triantafyllou's treatment is the firm's covered share of EU exports (a continuous intensity), ours is binary product coverage interacted with destination; extensive-margin line exit at the firm level can occur while the product stays present in the aggregate. Third, sample and data: his evidence is quarterly firm-to-firm customs records through 2026Q1 with the decline dating to the quarter after the December 2022 political agreement, while our annual BACI data end in 2024 and cannot separate the political-agreement, adoption and reporting margins. Fourth, and most importantly, our own estimate is fragile to the control sample (Section~\ref{sec:sensitivity}): small firm-level contractions diluted by within-product composition would be hard to detect here, and the positive point estimate should not be read as evidence against contraction at the firm level. Establishing whether firm-level contraction and product-level persistence coexist requires linking the two margins, which we leave to future work.
+
 \textbf{(d) Plain language for the policymaker.} \emph{Question: Has the EU's carbon border tax already hurt India's exports? Answer: On the evidence available so far, no --- covered exports to the EU have not fallen since the policy was announced, through the first full year of reporting. But our positive point estimates are fragile, and we cannot yet distinguish "no effect" from "effects too small or too noisy to measure". The real test begins in January 2026, when certificates are priced.}
 
 \subsection{Hypothesis scorecard}
@@ -416,6 +418,8 @@ None of the following relies on the fragile positive estimate as a robust findin
 \findent Perdana, S., \& Vielle, M. (2022). Making the EU Carbon Border Adjustment Mechanism acceptable and climate friendly for least developed countries. \emph{Energy Policy, 170}, 113245. \url{https://doi.org/10.1016/j.enpol.2022.113245}
 
 \findent Santos Silva, J. M. C., \& Tenreyro, S. (2006). The log of gravity. \emph{Review of Economics and Statistics, 88}(4), 641--658. \url{https://doi.org/10.1162/rest.88.4.641}
+
+\findent Triantafyllou, V. (2026). Taxing carbon across borders: Trade, pass-through, and green technology adoption (Job market paper, Cornell University). \url{https://vaiostriantafyllou.github.io/docs/jmp_triantafyllou.pdf}
 
 \findent Vriz, G. L., Cojoianu, T., Fischer, C., \& Taschini, L. (2026). Early signs that the EU carbon border adjustment mechanism is reshaping EU--India steel trade. \emph{Nature Climate Change, 16}(6), 737--741. \url{https://doi.org/10.1038/s41558-026-02607-y}
 
